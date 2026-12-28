@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:weightSum="10" >
+
+    <RelativeLayout
+        android:id="@+id/llheader"
+        android:layout_width="fill_parent"
+        android:layout_height="6dp"
+        android:layout_weight=".8"
+        android:background="#FFF" >
+
+        <TextView
+            android:id="@+id/txtHead"
+            style="@style/WizardPageTitle"
+            android:gravity="end"
+            android:paddingEnd="9dp"
+            android:text="Wizard" />
+    </RelativeLayout>
+
+    <View
+        android:layout_width="fill_parent"
+        android:layout_height="1px"
+        android:layout_marginStart="15dp"
+        android:layout_marginEnd="15dp"
+        android:background="#09c" />
+
+    <LinearLayout
+        android:id="@+id/lldata"
+        android:layout_width="fill_parent"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:layout_weight="8"
+        android:background="#FFFFFF" >
+    </LinearLayout>
+
+    <RelativeLayout
+        style="?android:attr/buttonBarStyle"
+        android:layout_width="fill_parent"
+        android:layout_height="8dp"
+        android:layout_margin="0dp"
+        android:layout_weight="1.2"
+        android:background="#FFF"
+        android:gravity="start"
+        android:orientation="horizontal"
+        android:visibility="visible" >
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="1px"
+            android:layout_alignParentTop="true"
+            android:background="@android:color/transparent" />
+
+        <Button
+            android:id="@+id/btnOnline"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_alignParentBottom="true"
+            android:layout_alignParentTop="true"
+            android:background="@drawable/selectable_item_background"
+            android:gravity="center_horizontal|center_vertical"
+            android:text="@android:string/cancel"
+            android:textColor="#000"
+            android:textSize="26dp" />
+    </RelativeLayout>
+
+</LinearLayout>

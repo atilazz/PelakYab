@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:paddingEnd="5dp"
+    android:paddingBottom="10dp"
+    android:orientation="vertical"
+    android:paddingStart="5dp"
+    android:layout_height="wrap_content">
+
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_gravity="end"
+        android:gravity="end"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/btncopypardakht"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorAccent2"
+            android:gravity="center"
+            android:layout_marginEnd="10dp"
+            android:layout_alignParentStart="true"
+            android:textStyle="bold"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="کپی"/>
+
+        <TextView
+            android:id="@+id/txtshomarepardakht"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="0dp"
+            android:text="شماره پرداخت : 19532565"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_gravity="end"
+        android:gravity="end"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/btncopyghabz"
+            android:layout_width="50dp"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorAccent2"
+            android:gravity="center"
+            android:layout_marginEnd="10dp"
+            android:textStyle="bold"
+            android:layout_alignParentStart="true"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="کپی"/>
+
+        <TextView
+            android:id="@+id/txtshomareghabz"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:layout_marginEnd="0dp"
+            android:text="شماره قبض : 19532565"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+    <TextView
+        android:id="@+id/warningpardakhttext"
+        android:layout_weight="7"
+        android:textColor="#6C6E74"
+        android:layout_width="wrap_content"
+        android:textStyle="bold"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:paddingTop="6dp"
+        android:layout_height="wrap_content"
+        android:textSize="15sp"
+        android:text="@string/warningpardakht"/>
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_alignParentStart="true"
+        android:gravity="start"
+        android:layout_gravity="start"
+        android:layout_height="match_parent"
+        android:orientation="horizontal">
+        <Button
+            android:id="@+id/btnpardakht"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorAccent2"
+            android:textStyle="bold"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="پرداخت"/>
+        <Button
+            android:id="@+id/btnbikhial"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/colorAccent2"
+            android:textStyle="bold"
+            android:background="?android:attr/selectableItemBackground"
+            android:text="بی خیال"/>
+    </LinearLayout>
+
+
+</LinearLayout>

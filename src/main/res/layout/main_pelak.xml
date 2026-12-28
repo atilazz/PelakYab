@@ -1,0 +1,40 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:tools="http://schemas.android.com/tools"
+	android:layout_width="match_parent"
+	android:layout_height="match_parent"
+	tools:context=".activity.MainPelak">
+
+
+	<FrameLayout
+		android:id="@+id/ad"
+		android:layout_marginTop="5dp"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:layout_centerHorizontal="true"
+		android:layout_gravity="top"
+		android:visibility="gone"
+		>
+	</FrameLayout>
+
+
+	<RelativeLayout
+		android:layout_width="fill_parent"
+		android:layout_height="wrap_content"
+		android:layout_below="@+id/ad"
+		android:layout_marginTop="5dp"
+		android:gravity="start" >
+
+		<ExpandableListView
+			android:id="@+id/city_list"
+			android:listSelector="@drawable/list_selector_holo_light"
+			android:layout_width="match_parent"
+			android:paddingBottom="8dp"
+			android:layout_gravity="start"
+			android:gravity="start"
+			android:clipToPadding="false"
+			android:layout_height="fill_parent" >
+		</ExpandableListView>
+
+	</RelativeLayout>
+
+</RelativeLayout>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="list_item_title">#fff</color>
+    <color name="list_background_all">#413c3a</color>
+    <color name="list_background_pressed">#3eb7c9</color>
+    <color name="counter_text_bg">#e53b51</color>
+    <color name="counter_text_color">#FFF</color>
+
+    <color name="soratiads">#af749e</color>
+    <color name="grayads">#a9b3b6</color>
+
+
+    <color name="black">#ff000000</color>
+    <item type="color" name="green_button_disabled">@color/white_button_disabled</item>
+    <item type="color" name="green_button_drop_disabled">@color/white_button_drop_disabled</item>
+    <item type="color" name="green_button_drop_enabled">@color/green_leaf_dark</item>
+    <item type="color" name="green_button_drop_pressed">@color/green_leaf_dark</item>
+    <item type="color" name="green_button_drop_selected">@color/green_leaf_dark</item>
+    <item type="color" name="green_button_enabled">@color/green_leaf</item>
+    <item type="color" name="green_button_pressed">@color/green_leaf_dark</item>
+    <item type="color" name="green_button_selected">@color/green_leaf_light</item>
+    <color name="green_leaf">#ff77c924</color>
+    <color name="green_leaf_dark">#ff6cb51f</color>
+    <color name="green_leaf_light">#ffb6f52f</color>
+
+
+    <item type="color" name="grey_button_disabled">@color/white_button_disabled</item>
+    <item type="color" name="grey_button_drop_disabled">@color/white_button_drop_disabled</item>
+    <item type="color" name="grey_button_drop_enabled">@color/grey_leaf_dark</item>
+    <item type="color" name="grey_button_drop_pressed">@color/grey_leaf_dark</item>
+    <item type="color" name="grey_button_drop_selected">@color/grey_leaf_dark</item>
+    <item type="color" name="grey_button_enabled">@color/grey_leaf</item>
+    <item type="color" name="grey_button_pressed">@color/grey_leaf_dark</item>
+    <item type="color" name="grey_button_selected">@color/grey_leaf_light</item>
+    <color name="grey_leaf">#ff1cbbb4</color>
+    <color name="grey_leaf_dark">#ff0e837e</color>
+    <color name="grey_leaf_light">#ff39ded6</color>
+
+    <color name="transparent">#00000000</color>
+    <color name="white">#ffffffff</color>
+    <color name="white_button_disabled">#11000000</color>
+    <item type="color" name="white_button_drop_disabled">@color/transparent</item>
+    <!-- card colors -->
+    <color name="redlight">#EA4D8A</color>
+    <color name="subheader">#CECECE</color>
+    <color name="md_white_1000">#ffffffff</color>
+    <color name="md_grey_100">#fff5f5f5</color>
+    <color name="md_grey_900">#ff212121</color>
+    <color name="black_135">#2F2F2F</color>
+    <color name="colorPrimaryDark">#3b5375</color>
+    <color name="colorAccent">#EC7891</color>
+    <color name="colorAccent2">#F6041F</color>
+
+
+</resources>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    android:id="@+id/rel_empty"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="#EBEBEB"
+    android:visibility="visible"
+    android:layout_height="match_parent">
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_gravity="center_horizontal"
+    android:gravity="center_horizontal"
+    android:background="#EBEBEB"
+    android:orientation="vertical"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:gravity="center_horizontal"
+        android:background="@drawable/empty_car"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:textSize="28sp"
+        android:layout_marginTop="10dp"
+        android:textStyle="bold"
+        android:text="@string/listisempty"
+        android:textColor="@color/black"
+        android:gravity="center_horizontal"
+        android:layout_centerHorizontal="true"/>
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_height="wrap_content"
+        android:lineHeight="26dp"
+        android:textSize="18sp"
+        android:text="@string/insercardfrombutton"
+        android:textColor="#AEAEAE"
+        android:gravity="center_horizontal"
+        android:layout_centerHorizontal="true"/>
+   <!-- <android.support.design.widget.FloatingActionButton
+        android:id="@+id/fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|start"
+        android:layout_marginTop="80dp"
+        app:backgroundTint="@color/redlight"
+        android:layout_marginLeft="20dp"
+        app:elevation="2dp"
+        app:srcCompat="@drawable/ic_add" />-->
+
+</LinearLayout>
+</ScrollView>

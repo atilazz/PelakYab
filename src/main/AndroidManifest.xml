@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-sdk tools:overrideLibrary="com.google.zxing.client.android"
+         />
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+
+
+    <permission
+        android:name="com.blueprogrammer.pelakyab.permission.C2D_MESSAGE"
+        android:protectionLevel="signature" />
+
+
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Optional permissions -->
+
+    <uses-permission android:name="com.google.android.gms.permission.ACTIVITY_RECOGNITION" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!--<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />-->
+
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        tools:ignore="ScopedStorage" />
+
+
+    <uses-feature android:name="android.hardware.location" android:required="false"  tools:node="remove"/>
+    <uses-feature android:name="android.hardware.location.network" android:required="false"  tools:node="remove"/>
+
+     <!--########## Disable For none cafe bazar#######-->
+       <!--<uses-permission android:name="com.farsitel.bazaar.permission.PAY_THROUGH_BAZAAR" android:required="false"/>-->
+
+    <!--for compile sdk 33 or above-->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+
+
+    <!-- START: ShortcutBadger -->
+    <!-- Samsung -->
+    <uses-permission android:name="com.sec.android.provider.badge.permission.READ"/>
+    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE"/>
+
+    <!-- HTC -->
+    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT"/>
+
+    <!-- Sony -->
+    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE"/>
+    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE"/>
+
+    <!-- Apex -->
+    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT"/>
+
+    <!-- Solid -->
+    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE"/>
+
+    <!-- Huawei -->
+    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE" />
+    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS" />
+    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS" />
+
+    <!-- Oppo -->
+    <uses-permission       android:name="com.oppo.launcher.permission.WRITE_SETTINGS"   />
+    <!-- End: ShortcutBadger -->
+
+    <!--<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" android:required="false"/>-->
+    <!--###### Remove Peremission #####-->
+    <uses-permission
+        android:name="android.permission.ACCESS_COARSE_LOCATION"
+        tools:node="remove" />
+    <uses-permission
+        android:name="android.permission.ACCESS_FINE_LOCATION"
+        tools:node="remove" />
+
+
+    <application
+        android:name="com.blueprogrammer.pelakyab.MyApp"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:hardwareAccelerated="true"
+        android:usesCleartextTraffic="true"
+        android:exported="true"
+        android:configChanges="orientation|layoutDirection|locale"
+        android:largeHeap="true"
+        android:launchMode="singleTop"
+        android:supportsRtl="true"
+        android:theme="@style/PelakBaseTheme"
+        android:requestLegacyExternalStorage="true"
+        tools:replace="android:theme">
+        <!-- Sample AdMob App ID: ca-app-pub-3940256099942544~3347511713 -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-4516060417228577~5784478561"/>
+
+
+        <!-- Pushe -->
+        <!--<meta-data android:name="com.pushpole.sdk.token" android:value="PUSHPOLE_125059086112"/>-->
+        <!--<meta-data android:name="co.ronash.pushe.token" android:value="PUSHE_125059086112"/>-->
+       <!-- <service
+            android:name="me.cheshmak.android.sdk.core.push.CheshmakFirebaseMessagingService"
+            tools:node="remove" />-->
+
+
+
+
+        <!--<receiver android:name="com.blueprogrammer.utils.OnBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+
+            <meta-data
+                android:name="com.commonsware.cwac.wakeful"
+                android:resource="@xml/wakeful" />
+        </receiver>-->
+        <receiver android:name="com.blueprogrammer.utilityjobs.YadOnBootReceiver" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+
+            </intent-filter>
+
+            <meta-data
+                android:name="com.commonsware.cwac.wakeful"
+                android:resource="@xml/wakeful2" />
+        </receiver>
+
+        <!--<service
+            android:name="com.blueprogrammer.utils.AppService"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE"
+            ></service>-->
+        <!--<service
+            android:name="com.blueprogrammer.utilityjobs.YadService"
+            android:enabled="true"
+            android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE"></service>
+-->   <activity
+        android:name=".activity.HeaderFooter"
+        android:configChanges="layoutDirection|locale"
+        android:exported="false"
+        />
+        <activity
+            android:name=".activity.MainPelak"
+            android:label="@string/app_name"
+            android:exported="true"
+            android:theme="@style/AppTheme.Launcher"
+            android:hardwareAccelerated="true"
+            android:configChanges="layoutDirection|locale"
+            android:windowSoftInputMode="stateAlwaysHidden|adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+
+        <activity
+            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+            android:screenOrientation="fullSensor"
+            android:configChanges="layoutDirection|locale"
+            android:exported="true"
+            tools:replace="screenOrientation" />
+
+
+
+        <!--<receiver android:name=".SmsApp">-->
+            <!--<intent-filter android:priority="2147483647">-->
+                <!--<action android:name="android.provider.Telephony.SMS_RECEIVED" />-->
+
+                <!--<category android:name="android.intent.category.DEFAULT" />-->
+            <!--</intent-filter>-->
+        <!--</receiver>-->
+
+        <!--<activity android:name=".activity.Adsss" />-->
+        <!--<activity
+            android:name="ir.adad.client.AdadActivity"
+            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize"
+            android:theme="@android:style/Theme.Translucent" />
+
+        <meta-data
+            android:name="AdadToken"
+            android:value="16fef1f4b3e44dd8927c33050d96bf6d" />
+        <meta-data
+            android:name="AdadTestMode"
+            android:value="false" />
+        <meta-data
+            android:name="AdadLogging"
+            android:value="false" />-->
+
+        <!--
+        <service
+			android:name=".MFirebaseMessagingService">
+			<intent-filter>
+				<action android:name="com.google.firebase.MESSAGING_EVENT"/>
+			</intent-filter>
+		</service>
+
+		<service
+			android:name=".MFirebaseInstanceIDService">
+			<intent-filter>
+				<action android:name="com.google.firebase.INSTANCE_ID_EVENT"/>
+			</intent-filter>
+		</service>
+        -->
+
+        <!--<service
+            android:name=".OneSignalNotificationExtenderService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.onesignal.NotificationExtender" />
+            </intent-filter>
+        </service>-->
+
+        <!--<meta-data
+            android:name="io.fabric.ApiKey"
+            android:value="d2658ff8fa5e3b8f94d7899fa66496d04e6762ec"
+            />-->
+        <activity
+            android:name=".activity.PayActivity"
+            android:exported="true"
+            android:configChanges="layoutDirection|locale"
+            android:theme="@style/generalnotitle" />
+
+
+
+
+        <receiver android:name="com.blueprogrammer.worker.RemindersWorkerReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+            </intent-filter>
+
+        </receiver>
+
+
+
+    </application>
+
+</manifest>

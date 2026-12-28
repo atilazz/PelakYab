@@ -1,0 +1,369 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<string name="app_name">License plate finder</string>
+<string name="avarezi_titile">Vehicle tolls </string>
+<string name="navigation_drawer_open">Open navigation drawer</string>
+<string name="navigation_drawer_close">Close navigation drawer</string>
+<string name="khalafi"> Receive violation </string>
+<string name="nomremanfi"> Receive negative score </string>
+<string name="addcar"> Vehicle specifications registration </string>
+<string name="cardetails"> Vehicle specifications </string>
+<!-- TODO: Remove or change this placeholder text -->
+<string name="showkhalafilist"> Violation history </string>
+<string name="shownomrelist"> Negative score history </string>
+<string name="masiryabi"> Routing </string>
+<string name="abutus"> About us </string>
+<string name="nav_chhanel"> Car News Channel </string>
+<string name="exit">Exit</string>
+<string name="inputbarcode"> Enter the postcode barcode </string>
+<!--<string name="i_r_niran"><![CDATA[I.R&#xA;IRAN]]></string>-->
+<string name="i_r_niran">I.R&#xA;IRAN</string>
+<!--<string name="warningpardakht"> Note that after payment, your information will be registered with a delay of at least 72 hours on the Rahvar website, so if you are sure of the payment, make the payment.</string>-->
+<string name="warningpardakht"><b>Note that after payment, your information will be registered with a delay of at least 72 hours to a week and a maximum of two months on the Rahvar site. If you are aware of this method of payment, you can make a payment. After paying, be sure to save the receipt details (photo) </b>
+    </string>
+<string name="how_to_khalafi"> To receive a violation via the Internet, you need a postal code number, which you can find on your car card, as shown below.</string>
+<string name="how_to_khalafi1"> In new cars as shown below:</string>
+<!-- TODO: Remove or change this placeholder text -->
+
+<string name="hint_name"> Vehicle name </string>
+<string name="hint_barcode"> Postal code number </string>
+<string name="hint_meli"> Driver national code </string>
+<string name="hint_motor"> Engine number </string>
+<string name="hint_shasi"> Chassis number </string>
+<string name="hint_vin">Number Vin</string>
+<string name="btn_sign">Register</string>
+
+<string name="pelak_desk_iran">Iran</string>
+<string name="pelak_desk_harf">Letter</string>
+<string name="pelak_desk_doragham"> Two digits </string>
+<string name="pelak_desk_seragham">digits Three</string>
+<string name="hint_govahiname"> Certificate number </string>
+<string name="input_layout_khodro"> Enter vehicle and driver identification information </string>
+<string name="sub_head_text_input"> It is necessary to fill in the postal barcode to receive the violation and the certificate number to receive the negative score.</string>
+<string name="how_to_khalafi2"> You can also save information by registering your car details in the car details section in the App so that your car information is always available in the App to get a violation or a negative score.</string>
+<string name="how_to_khalafi3"> Also, according to the Rahvar website, the contents of this section are offline and are not connected to the Rahvar police database in any way, and an updated version with the following date is from the Rahvar police executive site. \n
+Due to the high volume of data and the lack of online communication to the main bank, the updating of information on a weekly basis is currently approved and implemented.\n
+According to the Cybercrime Law, abusers, offenders and cybercriminals will be dealt with legally.\n
+After inquiring about the amount of violations, you can pay your fines by contacting the portal of Bank Melli and using the bill ID and payment ID.\n
+Note: In case of payment of fines through this site, the information will be entered in the central system of Rahvar Police with a delay of 72 hours, which will be visible in the next update of the site violations information. \n</string>
+<string name="entergovahi"> Enter the certificate number </string>
+<string name="how_to_nomre"> To receive a negative score, you need a certificate number, which you can find in your certificate card as shown below:</string>
+<string name="how_to_nomre3"> Also according to Rahvar website:<br/>
+Dear compatriot:<br/>
+The contents of this section are offline and are not connected to the traffic police database in any way, and an updated version with the dates listed below is from the traffic police enforcement system.\n
+Due to the high volume of data and the lack of online communication to the main bank, information updates are currently approved and implemented on a weekly basis.<br/>
+According to the Cybercrime Law, abusers, offenders, and cybercriminals will be dealt with legally.<br/>
+To inquire about SMS, send the negative score of the certificate number to SMS number 1101202020.<br/>
+    </string>
+<string name="get_avarezi"> Payment of tolls </string>
+
+
+<string name="vorodbarcode"> Enter 8 or 9 digits barcode </string>
+<string name="entekhabbarcode"> Select vehicle :</string>
+<string name="selectcar">Select vehicle</string>
+<string name="estelamkhalafi"> Violation inquiry </string>
+<string name="fromweb"> Via the web </string>
+<string name="getonlywithvbarcode">* Receiving a violation is possible only with the postcode barcode number on the back of the car card </string>
+<string name="systemmessage"> System message </string>
+<string name="khalafinotfound"> Information about your car abuse has not been found on Rahvar 120 website so far </string>
+<string name="getkhalafiagain"> Receive violation again </string>
+<string name="errorincaptcha"> Error entering security code </string>
+<string name="tryagin"> Try again </string>
+<string name="inputinformation">Enter information</string>
+<string name="sakhainfor"> Sakha system information </string>
+<string name="inputsakhainform"> To view car violations, you must log in to the Sakha system. Enter the national code and password of your Sakha system.</string>
+<string name="inputcodemeli">Enter national code</string>
+<string name="passwords"> Password </string>
+<string name="reminderusepass"> Remember the login information </string>
+<string name="rigisterinsakha">If you have not registered in Sakha system before, you can register through the button below.</string>
+<string name="forgorpass"> Forget password </string>
+<string name="getnewkhalafi"> Through the menu and the option to receive a violation, you can receive your new violation to fill the list </string>
+<string name="tarikhchekhalafiempty"> Violation history is empty.</string>
+<string name="aboutustext"> This application is designed for the convenience of your work and you can send any comments and suggestions to us to help improve the software.</string>
+<string name="aboutuskhosh"> Download the app only from valid markets. And avoid downloading the app under different titles. If you are satisfied with using the app, please make us happy by registering your score in the market where you downloaded the app.</string>
+<string name="acceptsharayet"> By using the App, the user accepts the terms of use and is responsible for any correct or incorrect use of the App.</string>
+<string name="thankyoutext"> Always download the latest version of the application from the markets to fix the reported problems and bugs. Thank you for choosing us.</string>
+<string name="pishfarz"> Assumption </string>
+<string name="delete"> Delete </string>
+<string name="edit"> Edit </string>
+<string name="listisempty"> The list is empty </string>
+<string name="insercardfrombutton"> Register a car by clicking the button below so you can use the information entered in different parts of the program without having to re-enter it. </string>
+<string name="send">Send</string>
+<string name="contactusewithtel"> Communication via telegram </string>
+<string name="sendemail"> Send mail </string>
+<string name="newversion"> New version </string>
+<string name="infoaboutnewber"> New version information </string>
+<string name="downloadd"> Download </string>
+<string name="bikhial">Ignore</string>
+<string name="entershomaregovahi"> Enter your certificate number :</string>
+<string name="estelamhoshmandnomre">Smart inquiry negative score</string>
+<string name="getnegativefromweb">Get negative score via the web</string>
+<string name="register">Register</string>
+<string name="estelamnomremanfi">inquiry negative score</string>
+<string name="defaulttxt">default</string>
+<string name="shomaregovahinname">certificate number</string>
+<string name="ErrorShologhi">There is a problem with the Rahvar system. Please try again or use the web option. If you do not get results after a few attempts, please visit in the next few hours</string>
+<string name="Faghatkhod">Dear user, according to the traffic police law, you are only able to inquire about violations of your vehicles.</string>
+
+<string name="ErrorDevice">There is a problem, if your Android version is lower than 8, please download the violation via the web option. Otherwise, visit in a few hours.</string>
+
+<string name="ErrorVPn">Error code 6. The connection to the server has been lost. If you are using VPN, disconnect it and try again. If you encounter the same error again, try again in the next few hours.</string>
+<string name="Error429"><![CDATA[The number of requests to the server is very high.<br/>+
+    * If you are connected to the internet of the phone, put the phone in flight mode once and test again when connected to the internet <br/><br/>+
+    * If you connect through the modem, turn the modem off and on once and test again <br/>]]></string>
+<string name="ErrorGP">To use the program, you must have Google Play installed.</string>
+
+<string name="Error0">No response was received from the server. Please try again in a few hours.</string>
+<string name="SERVER_DISCONNECTED">Server is not available come back an hour later</string>
+
+<string name="wrong_ip">Rahvar site is only available with Iran IP. Please turn off your filter breaker. If you do not use the filter breaker, put the phone in flight mode once to get a new IP.</string>
+
+<string name="noOlderSdk">This method is only available for Android 5.1 and upper.</string>
+
+<string name="TimeError"> Please wait one minute between each request.</string>
+
+<string name="FirstShowMessage"><![CDATA[In this program, you can receive a violation of your car or motorcycle through a postcode.
+    <br/> Also, by having the certificate number in the negative score section, you can get the negative score of your certificate.<br/>+
+    <br/>This application is completely free and at no extra charge. Only it occasionally will show you an ad.<br/>+
+    Please continue to provide free services to you. Please rate us after you are satisfied with the program "+<br/>+
+    In case of any problem in the program, you can inform through support so that the problem can be solved in the shortest possible time.<br/>]]></string>
+
+
+<string name="FirstShowMessageManfi"><![CDATA[You can use the certificate number to get your negative score.<br/> Your comments and suggestions always inspire us.<br/>]]></string>
+
+<string name="KhalafiProblem">The inquiry service from Rahvar is disturbed.
+    <br/> Please receive a violation or negative score via the web.
+    <br/> If the problem is resolved and the system stabilizes, we will update the software immediately</string>
+
+
+<string name="govaginame9ragham"> Certificate number is more than 9 digits </string>
+<string name="codemeli10ragham"> The national code must be 10 digits.</string>
+<string name="inputpassword"> Enter the password </string>
+<string name="nodatarecorde"> Unregistered data </string>
+<string name="moyasarnistpardakhtghabz"> It is not possible to pay bills that do not have a bill number. To pay these bills and make sure the payment is correct, refer to the +10 police..</string>
+<string name="barcode8ta10ragham"> The card number should be 8 to 10 digits </string>
+<string name="tedadnomremanfi"> Number of negative scores </string>
+<string name="tedadtakhalof"> Number of violations </string>
+<string name="tarikhdaryaft"> Date Received:</string>
+
+
+
+<string name="helpkhalafimain"><![CDATA[✔Dear user, it is possible to receive a violation only by using the vehicle postal barcode on the back of the existing vehicle card <br/>
+                ✔ It is not possible to receive a violation online using the license plate or VIN of the vehicle]]></string>
+<string name="showavazrezsite">Show Site</string>
+
+<string name="daterecived">Date Received :</string>
+
+<string name="areyousuretodeletevio">Are you sure you want to delete the history of this violation?</string>
+
+<string name="areyousuredeletehistory">Are you sure you want to delete this history?</string>
+
+<string name="youwantdeletethiscar">Are you sure you want to delete this car?</string>
+<string name="yes">Yes</string>
+<string name="noo">No</string>
+<string name="okk">OK</string>
+<string name="version">version : </string>
+<string name="lamsforexit">Press again for exiting from app</string>
+<string name="pref_locale">localevalue</string>
+<string name="rateapp">Rate App</string>
+<string name="chglang">ChangeLanguage</string>
+<string name="select_language">Select Language</string>
+<string name="you_can_selec">Please select the language of the app from Persian and English.</string>
+
+<string name="securitynottue">The entered security code is not correct</string>
+<string name="pleasewaite"><![CDATA[Please waite<br/><br/> The application is receiving information]]></string>
+<string name="pleasewait2"><![CDATA[Please wait<br/> Communicating…]]></string>
+<string name="ramzyacodeshtebah">Wrong username or password</string>
+<string name="ratethisapp"><![CDATA[✅ Dear user, <font Color=#F6041F><b> please rate us </b></font>for supporting the program and continuing to  use it for free."
+                                            <br>You can always view and save your violations for free.
+                                            <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⭐️⭐️⭐️⭐️⭐️]]></string>
+<string name="plsinsert">To receive a violation, 8 or 9 digits of the barcode must be entered</string>
+<string name="insergovahi">To receive a negative score, 9 digits of the certificate must be entered</string>
+<string name="ratenow">Now</string>
+<string name="ratelater">Later</string>
+
+    <array name="nav_drawer_icons">
+        <item>@drawable/pelakya_ico</item>
+        <item>@drawable/nomremanfi_takhalof_ico</item>
+        <item>@drawable/jarayem_ico</item>
+        <item>@drawable/addsvehicle</item>
+        <item>@drawable/repair</item>
+        <item>@drawable/purchase</item>
+        <item>@drawable/reminder</item>
+        <item>@drawable/estelamnomre_ico</item>.
+        <item>@drawable/estelamkhalafi_ico</item>
+        <item>@drawable/helo_ico</item>
+        <item>@drawable/exit</item>
+        <item>@drawable/ico_newpelak</item>
+        <item>@drawable/ic_tarikhche</item>
+        <item>@drawable/nomremanfi_takhalof_ico</item>
+        <item>@drawable/motor_pelak</item>
+    </array>
+    <string name="app_menu"></string>
+    <string name="app_not"></string>
+    <string-array name="nav_drawer_items">
+        <item> license Plate Finder </item>
+        <item> Smart violation inquiry </item>
+        <item> Smart negative score inquiry </item>
+        <item> Register vehicle specifications </item>
+        <item> Car troubleshooting </item>
+        <item> Purchase application and remove ads</item>
+        <item> Reminders of service</item>
+        <item> Negative score</item>
+        <item> Traffic crime rates </item>
+        <item> Contact us </item>
+        <item> Exit </item>
+        <item> New license plates </item>
+        <item> History </item>
+        <item> Payment of tolls </item>
+        <item> Motorcycle license plate </item>
+    </string-array>
+
+    <string name="hint_km"> Enter your car kilometer </string>
+
+    <string name="hint_km_ghate"> Kilometers of the last service of this item </string>
+
+    <string name="hint_sal"> Year </string>
+    <string name="hint_mah"> Month </string>
+    <string name="hint_roz"> Day </string>
+    <string name="btn_service">register</string>
+    <string name="err_msg_sal"> Enter the data correctly </string>
+    <string name="err_msg_sal_big"> Enter a value less than the km of the car </string>
+    <string name="service_msg"> Enter the current km of the car </string>
+    <string name="yad_msg"> Record replacement or repair reminders </string>
+    <string name="hint_next_service_km">kilometer</string>
+    <string name="hint_next_service_mah"> Month </string>
+
+
+    <string name="err_msg_pp"> correct </string>
+    <string name="err_msg_name"> Enter the full name </string>
+    <string name="err_msg_motor"> Enter the engine number </string>
+    <string name="err_msg_Shasi"> Enter the chassis number </string>
+    <string name="err_msg_vin"> Enter the vin number </string>
+
+    <string name="hint_jostojo"> Search </string>
+
+
+    <string name="newpelak"> New license plates </string>
+
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="yadavar_msg_help"> The best time to change the car engine oil every 5000 thousand kilometers \n
+        Oil filter change time every 5000 thousand km \n
+        Time to change the air filter every 5000 thousand km \n
+        Time to change the room filter every 8000 thousand km \n
+        Time to change the gasoline filter every 10,000 thousand km \n
+        Braking oil change time every 50,000 km \n
+        Hydraulic oil change time every 50,000 km \n
+        Gearbox oil change time every 30,000 km \n
+        Candle and wire replacement time every 30,000 km \n
+        Alternator belt replacement time every 20,000 km \n
+        Time to change the timing belt every 60,000 km \n
+        Time to change the front brake pads every 20,000 km \n
+        Rear brake pad replacement time every 40,000 km \n
+        Time to change the clutch plate every 60,000 km \n
+        Cylinder head gasket replacement time per 100,000 km \n
+        Tire change time every 100,000 km \n
+        Time to change the car upholstery every 80,000 km \n
+        Replacement times of hinges and hoses every 30,000 km \n
+        Time to change the gas pump every 50,000 km \n
+        Engine stepper change time every 30,000 km \n
+        Replacement times of Canister can every 50,000 km \n
+        Time to replace car fuses every 40,000 km \n
+        Radiator replacement time every 70,000 km \n
+        Movable bearing replacement time every 100,000 km \n
+        Time to change the oil pump of the car every 90,000 km \n
+        Clutch wire replacement time every 40,000 km \n
+        Gas wire replacement time every 40,000 km \n
+        Washing time of injectors every 40,000 km \n
+        Radiator antifreeze replacement time every 20,000 km \n
+        Oxygen sensor replacement time every 50,000 km \n
+        Time to change the seals every 30,000 thousand km \n
+        Dust change time every 30,000 km \n
+        Replacement time of three plus horns every 40,000 km \n
+        Wheel disc replacement time every 100,000 km \n
+        Rear wheel bowl replacement time every 100,000 km \n
+        Double coil replacement time every 60,000 km \n
+        Doing these services on time will prevent your car from breaking down and staying on the road </string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="estelamavarzihoshmand">Smart tolls inquiry </string>
+    <string name="avarezifromweb"> Inquiry about tolls via the web </string>
+    <string name="getavarezi"> Get car tolls </string>
+    <string name="yadavar_help_titr">Help for reminder</string>
+    <string name="btn_sign_up">Register</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="tarikhchenomremanfi">Score History</string>
+    <string name="tarikhchekhalafi">Violation History</string>
+
+    <string name="contactuswithemailortel">Contact us with E-mail or telegram</string>
+    <string name="resource">Resource : </string>
+    <string name="programming">Designed and created by blpsoft group</string>
+
+    <string name="backupdatabase">Backup database.</string>
+    <string name="restorebackup">Restore backup.</string>
+    <string name="alertbackup">Note: The backup file replaces the currently stored data and your current data will be lost.</string>
+    <string name="backupingdata">Data backup</string>
+    <string name="setting">Setting</string>
+
+
+    <string name="allresource">The information in the application is all collected and used from the expertise and experience of experts along with the blue programming team. In addition, the sites inside the application are all referred to outside the application and are mentioned only for the introduction and easy use of users..</string>    <string name="kmm"> KM </string>
+
+    <string name="kmteyshodenotvared">Kilometers traveled: not entered</string>
+    <string name="kilometrtehshode">Kilometers of the car: </string>
+    <string name = "diplocar"> Political vehicles or diplomats </string>
+    <string name = "servicecar"> Service or service vehicles </string>
+    <string name = "gozermobaghat"> Temporary license plate cars </string>
+    <string name = "setadkol">General Staff of the Armed Forces </string>
+    <string name = "vezaratdefa"> Ministry of Defense vehicles </string>
+    <string name = "arteshcar"> Army vehicles </string>
+    <string name = "najacar"> NAJA Cars </string>
+    <string name = "irgccar"> Revolutionary Guards vehicles </string>
+    <string name = "tashrifatcar"> Ceremonial cars </string>
+    <string name = "dolaticar"> Government vehicles </string>
+    <string name = "keshavarzicar"> Agricultural Vehicles </string>
+    <string name = "omomicar"> Taxi cars </string>
+    <string name = "malolancar"> disabled cars </string>
+    <string name = "omimiacrs"> Public Vehicles </string>
+
+    <string name="weneedforwork">We need some permission to make the app work properly: </string>
+
+    <string name="allowpress">Please accept this access in the next dialog by clicking on the Allow option to make the software work properly.</string>
+
+    <string name="andd"> and </string>
+    <string name="writingtorxt">Allows an application to write to external storage.</string>
+    <string name="bybackuping"><![CDATA[By backing up, the previous data you backed up will be deleted and new information will be replaced? <br> Are you sure?<br>]]></string>
+    <string name="restorebackup2"><![CDATA[By restoring the information, all the information registered by the user will be deleted and new information will be replaced.<br/> Are you sure?<br>]]></string>
+    <string name="allowinsetting">To backup and restore it, you need access to memory, which you disabled by clicking on the button opposite, enable access through the settings section and click on the permissions section.</string>
+    <string name="permission_title_rationale">Permission needed</string>
+    <string name="permission_write_storage_rationale">Storage write permission is needed to save the backup.</string>
+    <string name="cancel">Cancel</string>
+    <string name="open">Open</string>
+    <string name="backupsucced">The backup was successful.</string>
+    <string name="backuperror">Unfortunately backup is not possible.</string>
+    <string name="notbackupyet">You have not backed up your information yet.</string>
+    <string name="restorysucced">Data restore successfully.</string>
+    <string name="erroronrestore">Unfortunately, it is not possible to restore the information</string>
+    <string name="pleasewaitt">Please wait for the page to load ...</string>
+    <string name="pleaseselectonapp">Please select an app</string>
+    <string name="emailnotinstall">Your email not setup</string>
+    <string name="pelakyabsoft">PelakYab App</string>
+    <string name="klmdigar">KM</string>
+    <string name="tavizdar">Switch on</string>
+    <string name="nextmont">Month</string>
+
+    <string name="tarikhyadavar">Reminder date</string>
+    <string name="pelakrezerv"><![CDATA[All the letters of this license plate are for the province<font Color=\'#000\'> </font><font Color=#3366bb>]]></string>
+    <string name="andcity"><![CDATA[</font><font Color=\'#000\'> & city </font><font Color=\'#ff0000\'>]]></string>
+    <string name="rezervostan">This license plate of the province</string>
+    <string name="letter">letter</string>
+    <string name="inpelakbarayeostan">This license plate is for the province</string>
+
+    <string name="andicity"> and city</string>
+    <string name="allproviance">All provinces </string>
+    <string name="astt"> </string>
+    <string name="ostanha">Provinces</string>
+    <string name="pelakkhodro">License Plate</string>
+
+
+</resources>

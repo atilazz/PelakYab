@@ -1,0 +1,193 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:id="@+id/rel_card_view_eyb"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="8dp"
+
+    >
+    <androidx.cardview.widget.CardView
+        xmlns:card_view="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/card_view_khalaf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        card_view:cardCornerRadius="4dp"
+        card_view:cardPreventCornerOverlap="false"
+        card_view:cardElevation="2dp"
+        android:gravity="end"
+        android:layout_marginEnd="10dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginBottom="2dp"
+        >
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:orientation="vertical"
+            android:padding="10dp"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="bottom|start"
+                android:orientation="vertical" >
+                <TextView
+                    android:id="@+id/txtnoa"
+                    android:text="تسلیمی"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:gravity="center_horizontal"
+                    android:paddingBottom="4dp"
+                    android:paddingStart="6dp"
+                    android:paddingTop="4dp"
+                    android:textDirection="anyRtl"
+                    android:paddingEnd="6dp"
+                    android:textSize="@dimen/text_size_cardview"
+                    android:textColor="@color/black"
+                    android:background="@drawable/backtextred"
+                    />
+                <TextView
+                    android:id="@+id/txttarikh"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:gravity="center_horizontal"
+                    android:paddingBottom="4dp"
+                    android:layout_marginStart="1dp"
+                    android:paddingStart="4dp"
+                    android:textDirection="anyRtl"
+                    android:paddingEnd="4dp"
+                    android:background="@drawable/backtext"
+                    android:paddingTop="4dp"
+                    android:text="1396/05/12 15:40"
+                    android:textSize="@dimen/text_size_cardview"
+                    android:textColor="@color/black" />
+
+            </RelativeLayout>
+            <TextView
+                android:id="@+id/txtprice"
+                android:layout_width="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_size_cardview"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="end"
+                android:text="مبلغ : 42000"
+                />
+
+            <TextView
+                android:id="@+id/txtbarcodetakhalof"
+                android:layout_width="wrap_content"
+                android:layout_alignParentEnd="true"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_size_cardview"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="end"
+                android:text="بارکد تخلف : 5693266"
+                />
+            <TextView
+                android:id="@+id/txtshtakhalof"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_size_cardview"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="end"
+                android:text="شرح تخلف : تسلیمی"
+                />
+            <TextView
+                android:id="@+id/txtserialtakhalof"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_size_cardview"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="end"
+                android:text="سریال : 65105253"
+                />
+            <TextView
+                android:id="@+id/txtmahaltakhalof"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_size_cardview"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="end"
+                android:text="محل تخلف : بزرگراه صدر"
+                />
+            <TextView
+                android:id="@+id/txtshenasepardakht"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_size_cardview"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="end"
+                android:text="شناسه پرداخت : 0000400013449"
+                />
+            <TextView
+                android:id="@+id/txtghabzpardakht"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="@dimen/text_size_cardview"
+                android:textColor="@color/black"
+                android:gravity="end"
+                android:layout_marginTop="10dp"
+                android:layout_gravity="end"
+                android:text="شناسه قبض : 5238285700293"
+                />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_height="match_parent">
+                <Button
+                    android:id="@+id/btnpardakht"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="پرداخت"
+                    android:background="?android:attr/selectableItemBackground"
+                    android:layout_gravity="start"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/text_size_cardview_button"
+                    android:gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:textColor="@color/redlight"
+                    />
+                <Button
+                    android:id="@+id/btnersal"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="اشتراک گذاری"
+                    android:layout_marginStart="5dp"
+                    android:background="?android:attr/selectableItemBackground"
+                    android:layout_gravity="start"
+                    android:textStyle="bold"
+                    android:textSize="@dimen/text_size_cardview_button"
+                    android:gravity="center"
+                    android:layout_marginTop="10dp"
+                    android:textColor="@color/redlight"
+                    />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

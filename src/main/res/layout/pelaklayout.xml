@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#FFF">
+    
+    <View
+        android:layout_width="fill_parent"
+        android:layout_height="1px"
+        android:background="#42BDEF" />
+
+    <com.astuetz.viewpager.extensions.FixedTabsView
+        android:id="@+id/fixed_tabs"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:gravity="start"
+        android:background="#993baea3" />
+    <View
+        android:layout_width="fill_parent"
+        android:layout_height="3dip"
+        android:layout_below="@+id/fixed_tabs"
+        android:background="@drawable/shadow" />
+
+    <androidx.viewpager.widget.ViewPager
+        android:id="@+id/pager"
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent"
+        android:layout_below="@+id/fixed_tabs" />
+
+</RelativeLayout>

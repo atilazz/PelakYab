@@ -1,0 +1,196 @@
+buildscript {
+    repositories {
+        mavenCentral()
+
+        maven { url 'https://plugins.gradle.org/m2/'}
+    }
+
+    dependencies {
+
+        //classpath 'gradle.plugin.com.onesignal:onesignal-gradle-plugin:[0.12.2, 0.99.99]'
+    }
+}
+
+apply plugin: 'com.android.application'
+// Add the Firebase Crashlytics plugin.
+apply plugin: 'com.google.gms.google-services'
+apply plugin: 'com.google.firebase.crashlytics'
+
+
+repositories {
+    mavenCentral()
+    maven { url 'https://maven.google.com' }
+
+}
+
+
+
+
+android {
+
+
+
+    dependenciesInfo {
+        // Disables dependency metadata when building APKs.
+        includeInApk = false
+        // Disables dependency metadata when building Android App Bundles.
+        includeInBundle = false
+    }
+    configurations.configureEach {
+        resolutionStrategy.force "org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.20"
+    }
+
+    //buildToolsVersion '29.0.2'
+
+
+
+    defaultConfig {
+        applicationId "com.blueprogrammer.pelakyab"
+        minSdkVersion 19
+        compileSdk 33
+        targetSdkVersion 33
+        multiDexEnabled true
+        versionCode 124
+        versionName "2.5.9"
+
+
+
+        vectorDrawables.useSupportLibrary = true
+    }
+    signingConfigs{
+        key{
+            keyAlias 'blueprogrammer'
+            keyPassword '1368213Mosi***$$$'
+            storeFile file('I:\\Project\\AllKeystore\\allstore.keystore')
+            storePassword '1368213Mosi***$$$'
+        }
+    }
+    buildTypes {
+        debug{
+            firebaseCrashlytics {
+                // If you don't need crash reporting for your debug build,
+                // you can speed up your build by disabling mapping file uploading.
+                mappingFileUploadEnabled false
+            }
+
+            signingConfig signingConfigs.key
+        }
+    }
+
+
+    buildTypes {
+        release {
+            shrinkResources true
+            minifyEnabled true
+            //android.enableR8 = true
+            zipAlignEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    configurations {
+        //noinspection DuplicatePlatformClasses
+        all*.exclude group: 'org.apache.httpcomponents', module: 'httpclient'
+        all*.exclude group: 'org.apache.httpcomponents', module: 'httpcore'
+    }
+
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    namespace 'com.blueprogrammer.pelakyab'
+}
+
+
+
+ext {
+    //supportLibraryVersion = '27.1.1'
+    supportLibraryVersion = '28.0.0'
+    googlePlayVersion = '17.1.3'
+    googlePlayVersionOl = '17.1.0'
+
+}
+
+dependencies {
+
+    implementation fileTree(include: ['*.jar'], dir: 'libs')
+
+
+    //implementation project(':cWACWakefulIntentService')
+    //implementation project(':showTipsView')
+    //implementation project(':blueProgrammersUtils')
+    //implementation project(':toastLib')
+    implementation files('libs/commons-codec-1.9.jar')
+    implementation 'androidx.recyclerview:recyclerview:1.3.0'
+    implementation 'androidx.media:media:1.6.0'
+    implementation 'androidx.exifinterface:exifinterface:1.3.6'
+    implementation 'androidx.browser:browser:1.5.0'
+    implementation 'com.google.android.material:material:1.8.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'androidx.preference:preference:1.2.0'
+    implementation 'androidx.legacy:legacy-preference-v14:1.0.0'
+    implementation 'androidx.core:core:1.10.0'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'com.google.firebase:firebase-messaging:23.1.2'
+    //implementation 'com.google.firebase:firebase-crash:16.2.1'
+    implementation 'com.google.android.gms:play-services-measurement-sdk-api:21.2.2'
+    implementation 'com.google.android.gms:play-services-analytics:18.0.2'
+    implementation 'com.google.firebase:firebase-core:21.1.1'
+    implementation "com.google.android.gms:play-services-gcm:17.0.0"
+    implementation "com.google.android.gms:play-services-location:21.0.1"
+    implementation "com.google.android.gms:play-services-maps:18.1.0"
+    /*implementation "com.google.android.gms:play-services-ads:${googlePlayVersion}"*/
+    implementation 'com.google.android.gms:play-services-ads:22.0.0'
+    /*implementation ("com.google.android.gms:play-services-base:${googlePlayVersion}"){
+        force = true
+    }*/
+    //implementation 'com.onesignal:OneSignal:[3.11.2 , 3.99.99]'
+    // Add the Firebase Crashlytics SDK.
+    implementation 'com.google.firebase:firebase-crashlytics:18.3.6'
+    // Recommended: Add the Google Analytics SDK.
+    implementation 'com.google.firebase:firebase-analytics:21.2.2'
+    implementation 'com.google.android.play:core:1.10.3'
+    implementation 'androidx.multidex:multidex:2.0.1'
+    implementation 'org.jsoup:jsoup:1.15.4'
+    //implementation 'com.squareup.picasso:picasso:2.71828'
+    implementation 'org.apache.commons:commons-text:1.10.0'
+    /*implementation 'com.crashlytics.sdk.android:answers:1.4.7'*/
+    implementation 'com.github.bumptech.glide:glide:4.15.1'
+    implementation 'org.jetbrains:annotations:24.0.1'
+    annotationProcessor 'com.github.bumptech.glide:compiler:4.15.1'
+    //implementation "android.arch.lifecycle:runtime:2.2.0"
+    //implementation 'android.arch.lifecycle:extensions:1.1.1'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.1'
+
+    def work_version = '2.8.1'
+    // (Java only)
+    implementation "androidx.work:work-runtime:2.8.1"
+    // optional - GCMNetworkManager support
+    implementation "androidx.work:work-gcm:$work_version"
+    implementation 'com.google.android.gms:play-services-basement:18.2.0'
+
+    dependencies {
+        implementation('com.journeyapps:zxing-android-embedded:4.2.0') { transitive = false }
+        /*implementation 'androidx.appcompat:appcompat:1.0.2'*/
+        implementation 'com.google.zxing:core:3.3.0'
+    }
+    def room_version = '2.5.1'
+
+    implementation "androidx.room:room-runtime:$room_version"
+    annotationProcessor "androidx.room:room-compiler:$room_version"
+    implementation 'com.jakewharton:process-phoenix:2.1.2'
+    //implementation "com.github.YarikSOffice:lingver:1.3.0"
+    implementation 'com.akexorcist:localization:1.2.11'
+    implementation ('com.akexorcist:localization:1.2.11') {
+        exclude group: 'androidx.core', module: 'core'
+    }
+
+
+
+}
+
+
+// Add the Firebase Crashlytics plugin.
+

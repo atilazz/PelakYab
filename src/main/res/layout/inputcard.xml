@@ -1,0 +1,318 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" >
+<RelativeLayout 
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal">
+     <FrameLayout
+        	android:id="@+id/ad"
+        	android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+			android:layout_gravity="center_vertical|center_horizontal|top"
+            >
+	</FrameLayout>
+<androidx.cardview.widget.CardView
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_below="@+id/ad"
+    android:layout_width="match_parent"
+
+    android:layout_height="wrap_content"
+    android:layout_gravity="top|end"
+    android:layout_margin="10dp"
+    app:cardElevation="3dp"
+    card_view:cardCornerRadius="3dp"
+    card_view:cardPreventCornerOverlap="false" >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical" >
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#3baea3"
+            android:orientation="vertical"
+            android:padding="17dp" >
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:gravity="center"
+                android:text="@string/input_layout_khodro"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+        </LinearLayout>
+  
+        
+       
+	<LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="15dp"
+        android:orientation="vertical"
+        android:paddingStart="14dp"
+        android:paddingEnd="14dp"
+        android:paddingBottom="15dp">
+		<TableRow
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity=""
+            android:gravity="center_vertical"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="10dp" >
+          <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_govahiname"
+            android:paddingTop="5dp"
+            android:gravity="end"
+            android:layout_weight=".50"
+            android:theme="@style/TextLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/input_govahiname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:gravity="end"
+                android:layout_weight=".50"
+                android:nextFocusDown="@+id/input_barcode"
+                android:inputType="number"
+                android:hint="@string/hint_govahiname" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_name"
+            android:paddingTop="5dp"
+            android:gravity="end"
+            android:layout_weight=".50"
+            android:theme="@style/TextLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/input_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_weight=".50"
+                android:gravity="end"
+                android:nextFocusDown="@+id/input_govahiname"
+                android:hint="@string/hint_name" />
+        </com.google.android.material.textfield.TextInputLayout>
+         
+        </TableRow>
+        <TableRow
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity=""
+            android:gravity="center_vertical"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="10dp" >
+          <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_meli"
+            android:paddingTop="5dp"
+            android:gravity="end"
+            android:layout_weight=".50"
+            android:theme="@style/TextLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/input_meli"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:gravity="end"
+                android:layout_weight=".50"
+                android:nextFocusDown="@+id/input_iran"
+                android:inputType="number"
+                android:hint="@string/hint_meli" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_barcode"
+            android:paddingTop="5dp"
+            android:gravity="end"
+            android:layout_weight=".50"
+            android:theme="@style/TextLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/input_barcode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:singleLine="true"
+                android:layout_weight=".50"
+                android:gravity="end"
+                android:inputType="number"
+                android:nextFocusDown="@+id/input_meli"
+                android:hint="@string/hint_barcode" />
+        </com.google.android.material.textfield.TextInputLayout>
+         
+        </TableRow>
+
+        <TableRow
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity=""
+            android:gravity="center_vertical"
+            android:padding="10dp" >
+
+             <com.google.android.material.textfield.TextInputLayout
+	           android:id="@+id/input_layout_seragham"
+	           android:layout_width="match_parent"
+	           android:layout_height="wrap_content"
+	           android:layout_weight=".25"
+	           android:theme="@style/TextLabel" >
+
+            <EditText
+                android:id="@+id/input_seragham"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:maxLength="3"
+                android:layout_weight=".25"
+                android:nextFocusDown="@+id/input_shasi"
+                android:hint="@string/pelak_desk_seragham"
+                android:inputType="number" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+	           android:id="@+id/input_layout_harf"
+	           android:layout_width="match_parent"
+	           android:layout_height="wrap_content"
+	           android:layout_weight=".25"
+	           android:theme="@style/TextLabel" >
+
+            <EditText
+                android:id="@+id/input_harf"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:maxLength="3"
+                android:nextFocusDown="@+id/input_seragham"
+                android:layout_weight=".25"
+                android:hint="@string/pelak_desk_harf"
+                android:inputType="text" />
+        </com.google.android.material.textfield.TextInputLayout>
+		<com.google.android.material.textfield.TextInputLayout
+	           android:id="@+id/input_layout_doragham"
+	           android:layout_width="match_parent"
+	           android:layout_height="wrap_content"
+	           android:layout_weight=".25"
+	           android:theme="@style/TextLabel" >
+
+            <EditText
+                android:id="@+id/input_doragham"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:nextFocusDown="@+id/input_harf"
+                android:maxLength="2"
+                android:layout_weight=".25"
+                android:hint="@string/pelak_desk_doragham"
+                android:inputType="number" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.textfield.TextInputLayout
+	           android:id="@+id/input_layout_iran"
+	           android:layout_width="match_parent"
+	           android:layout_height="wrap_content"
+	           android:layout_weight=".25"
+	           android:theme="@style/TextLabel" >
+
+            <EditText
+                android:id="@+id/input_iran"
+                android:layout_width="fill_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:maxLength="2"
+                android:nextFocusDown="@+id/input_doragham"
+                android:layout_weight=".25"
+                android:hint="@string/pelak_desk_iran"
+                android:inputType="number" />
+        </com.google.android.material.textfield.TextInputLayout>
+        </TableRow>
+        
+         <TableRow
+             android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity=""
+            android:gravity="center_vertical"
+            android:padding="10dp" >
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_motor"
+            android:paddingTop="5dp"
+            android:layout_weight=".50"
+            android:theme="@style/TextLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/input_motor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:nextFocusDown="@+id/input_vin"
+                android:layout_weight=".50"
+                android:inputType="text"
+                android:hint="@string/hint_motor" />
+        </com.google.android.material.textfield.TextInputLayout>
+        
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_shasi"
+            android:paddingTop="5dp"
+            android:layout_weight=".50"
+            android:theme="@style/TextLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/input_shasi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:layout_weight=".50"
+                android:nextFocusDown="@+id/input_motor"
+                android:inputType="text"
+                android:hint="@string/hint_shasi" />
+        </com.google.android.material.textfield.TextInputLayout>
+        </TableRow>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/input_layout_vin"
+            android:paddingTop="5dp"
+            android:theme="@style/TextLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/input_vin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:inputType="text"
+                android:hint="@string/hint_vin" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <Button android:id="@+id/btn_signup"
+            android:layout_width="fill_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_sign_up"
+            android:background="@drawable/btn_green"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_marginTop="20dp"
+            android:textColor="@android:color/white"/>
+	</LinearLayout>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
+</RelativeLayout>
+</ScrollView>

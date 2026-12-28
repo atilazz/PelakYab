@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="ltr"
+    android:orientation="vertical"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <include
+        android:id="@+id/pelk_row"
+        android:layout_centerHorizontal="true"
+        layout="@layout/list_pelak_row"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginRight="10dp"
+        android:layout_width="match_parent"/>
+    <include
+        android:id="@+id/majomoe_row"
+        android:layout_below="@+id/pelk_row"
+        layout="@layout/list_majmoe_row"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginRight="10dp"
+        android:layout_width="match_parent"/>
+
+
+    <androidx.recyclerview.widget.RecyclerView
+        xmlns:tools="http://schemas.android.com/tools"
+        android:id="@+id/list"
+        android:layout_below="@+id/majomoe_row"
+        android:name="com.blueprogrammer.khalafikhodro.fragment.RizKhalafiFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="50dp"
+        android:clipToPadding="false"
+        tools:context=".fragment.KhalafiRizFrg"
+        tools:listitem="@layout/kahalfi_rec_layout" />
+    <FrameLayout
+        android:id="@+id/ad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="0dp"
+        android:layout_gravity="center_vertical|center_horizontal|bottom"
+        />
+
+
+</RelativeLayout>

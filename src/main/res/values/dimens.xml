@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">16.0dip</dimen>
+    <dimen name="activity_vertical_margin">16.0dip</dimen>
+    <dimen name="min_activity_vertical_margin">5.0dip</dimen>
+    <item type="dimen" name="card_btn_corner">@dimen/card_corner</item>
+    <item type="dimen" name="card_btn_drop_height">@dimen/card_drop_height</item>
+    <dimen name="card_btn_padding">12.0dip</dimen>
+    <dimen name="card_btn_grey_padding">4.0dip</dimen>
+    <dimen name="card_btn_green_padding">4.0dip</dimen>
+    <dimen name="card_corner">4.0dip</dimen>
+    <dimen name="card_drop_height">3.0dip</dimen>
+
+
+
+    <!-- Default screen margins, per the Android Design guidelines. -->
+
+
+    <dimen name="space_bet_top">70dp</dimen>
+    <dimen name="min_space_top">5dp</dimen>
+    <dimen name="space_bet_top_nim">50dp</dimen>
+
+    <dimen name="rel_khalafifrg_margin">10dp</dimen>
+    <dimen name="text_size_cardview">16sp</dimen>
+    <dimen name="text_size_cardview_biger">17sp</dimen>
+    <dimen name="text_size_cardview_biger2">19sp</dimen>
+    <dimen name="title_text_size">21sp</dimen>
+    <dimen name="text_size_cardview_button">16sp</dimen>
+
+    <dimen name="detail_backdrop_height">256.0dip</dimen>
+
+    <dimen name="cardCornerRadius">4dp</dimen>
+    <dimen name="cardElevation">4dp</dimen>
+    <dimen name="cardview_horizontal_padding">6dp</dimen>
+    <dimen name="cardview_vertical_padding">2dp</dimen>
+
+
+</resources>

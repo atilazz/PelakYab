@@ -1,0 +1,358 @@
+<resources>
+    <string name="app_name">پلاک یاب + خلافی</string>
+
+    <string-array name="nav_drawer_items">
+        <item>پلاک ياب</item>
+        <item>استعلام خلافی هوشمند</item>
+        <item>استعلام نمره منفی هوشمند</item>
+        <item>ثبت مشخصات خودرو</item>
+        <item>عیب یابی خودرو</item>
+        <item>خرید نرم افزار و حذف تبلیغات</item>
+        <item>یادآوری سرویس و تعویض قطعات</item>
+        <item>نمره منفی تخلفات رانندگی</item>
+        <item>نرخ جرایم رانندگی</item>
+        <item>ارتباط با ما</item>
+        <item>خروج</item>
+        <item>پلاک های جدید</item>
+        <item>تاریخچه ها</item>
+        <item>پرداخت عوارضی</item>
+        <item>پلاک موتورسیکلت</item>
+    </string-array>
+
+    <array name="nav_drawer_icons">
+        <item>@drawable/pelakya_ico</item>
+        <item>@drawable/nomremanfi_takhalof_ico</item>
+        <item>@drawable/jarayem_ico</item>
+        <item>@drawable/addsvehicle</item>
+        <item>@drawable/repair</item>
+        <item>@drawable/purchase</item>
+        <item>@drawable/reminder</item>
+        <item>@drawable/estelamnomre_ico</item>.
+        <item>@drawable/estelamkhalafi_ico</item>
+        <item>@drawable/helo_ico</item>
+        <item>@drawable/exit</item>
+        <item>@drawable/ico_newpelak</item>
+        <item>@drawable/ic_tarikhche</item>
+        <item>@drawable/nomremanfi_takhalof_ico</item>
+        <item>@drawable/motor_pelak</item>
+    </array>
+
+    <string name="app_menu"></string>
+    <string name="app_not"></string>
+
+
+
+
+
+    <string name="hint_km">کیلومتر خودرو خود را وارد کنید</string>
+
+    <string name="hint_km_ghate">کیلومتر آخرین سرویس این  آیتم</string>
+
+    <string name="hint_sal">سال</string>
+    <string name="hint_mah">ماه</string>
+    <string name="hint_roz">روز</string>
+    <string name="btn_service">ثبت</string>
+    <string name="err_msg_sal">داده ها رو درست وارد کنید</string>
+    <string name="err_msg_sal_big">مقداری کوچکتر از کیلومتر طی شده خودرو وارد کنید</string>
+    <string name="service_msg">کیلومتر فعلی طی شده خودرو را وارد کنید</string>
+    <string name="yad_msg">ثبت یادآور تعویض و یا تعمیر</string>
+    <string name="hint_next_service_km">کیلومتر</string>
+    <string name="hint_next_service_mah">ماه</string>
+
+
+    <string name="err_msg_pp">اصلاح کنید</string>
+    <string name="err_msg_name">نام کامل  را وارد کنيد</string>
+    <string name="err_msg_motor">شماره  موتور را وارد کنيد</string>
+    <string name="err_msg_Shasi">شماره شاسي را وارد کنيد</string>
+    <string name="err_msg_vin">شماره  vin را وارد کنيد</string>
+
+    <string name="hint_jostojo">جستجو</string>
+
+
+    <string name="pelak_desk_iran">ایران</string>
+    <string name="pelak_desk_harf">حرف</string>
+    <string name="pelak_desk_doragham">دورقم</string>
+    <string name="pelak_desk_seragham">سه رقم</string>
+    <string name="hint_govahiname">شماره گواهینامه</string>
+    <string name="input_layout_khodro">ورود اطلاعات شناسایی خودرو و راننده</string>
+    <string name="newpelak">پلا ک های جدید</string>
+
+    <string name="inputbarcode">ورود بارکد پستی</string>
+
+    <string name="i_r_niran">I.R&#xA;IRAN</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="yadavar_msg_help">بهترین زمان تعویض روغن موتور خودرو هر ۵۰۰۰ هزار کیلومتر\n
+زمان تعویض فیلتر روغن هر ۵۰۰۰ هزار کیلومتر\n
+زمان تعویض فیلتر هوا هر ۵۰۰۰ هزار کیلومتر\n
+زمان تعویض فیلتر اتاق هر ۸۰۰۰ هزار کیلومتر\n
+زمان تعویض صافی بنزین هر ۱۰۰۰۰ هزار کیلومتر\n
+زمان تعویض روغن ترمز هر ۵۰۰۰۰ هزار کیلومتر\n
+زمان تعویض روغن هیدرولیک هر ۵۰۰۰۰ هزار کیلومتر\n
+زمان تعویض روغن گیربکس دنده ای هر ۳۰۰۰۰ هزار کیلومتر\n
+زمان تعویض شمع و وایر هر ۳۰۰۰۰ هزار کیلومتر\n
+زمان تعویض تسمه دینام هر ۲۰۰۰۰ هزار کیلومتر\n
+زمان تعویض تسمه تایم هر ۶۰۰۰۰ هزار کیلومتر\n
+زمان تعویض لنت ترمز جلو هر ۲۰۰۰۰ هزار کیلومتر\n
+زمان تعویض لنت ترمز عقب هر ۴۰۰۰۰ هزار کیلومتر\n
+زمان تعویض صفحه کلاج هر ۶۰۰۰۰ هزار کیلومتر\n
+زمان تعویض واشر سرسیلندر هر ۱۰۰۰۰۰ هزار کیلومتر\n
+زمان تعویض لاستیک هر ۱۰۰۰۰۰ هزار کیلومتر\n
+زمان تعویض جلوبندی خودرو هر ۸۰۰۰۰ هزار کیلومتر\n
+زمان تعویض جنت ها و شلنگ ها هر ۳۰۰۰۰ هزار کیلومتر\n
+زمان تعویض پمپ بنزین هر ۵۰۰۰۰ هزار کیلومتر\n
+زمان تعویض استپر موتور هر ۳۰۰۰۰ هزار کیلومتر\n
+زمان تعویض قوطی کنیستر هر ۵۰۰۰۰ هزار کیلومتر\n
+زمان تعویض فیوزهای خودرو هر ۴۰۰۰۰ هزار کیلومتر\n
+زمان تعویض رادیاتور هر ۷۰۰۰۰ هزار کیلومتر\n
+زمان تعویض یاتاقان متحرک هر ۱۰۰۰۰۰ هزار کیلومتر\n
+زمان تعویض اویل پمپ خودرو هر ۹۰۰۰۰ هزار کیلومتر\n
+زمان تعویض سیم کلاچ هر ۴۰۰۰۰ هزار کیلومتر\n
+زمان تعویض سیم گاز هر ۴۰۰۰۰ هزار کیلومتر\n
+زمان شسشوی انژکتورها هر ۴۰۰۰۰ هزار کیلومتر\n
+زمان تعویض ضدیخ رادیاتور هر ۲۰۰۰۰ هزار کیلومتر\n
+زمان تعویض سنسور اکسیژن هر ۵۰۰۰۰ هزار کیلومتر\n
+زمان تعویض کاسنمدها هر ۳۰۰۰۰ هزار کیلومتر\n
+زمان تعویض گردگیرها هر ۳۰۰۰۰ هزار کیلومتر\n
+زمان تعویض سه شاخ پلوس هر ۴۰۰۰۰ هزار کیلومتر\n
+زمان تعویض دیسک چرخ هر ۱۰۰۰۰۰ هزار کیلومتر\n
+زمان تعویض کاسه چرخ عقب هر ۱۰۰۰۰۰ هزار کیلومتر\n
+زمان تعویض کوئل دوبل هر ۶۰۰۰۰ هزار کیلومتر\n
+انجام به موقع این سرویس ها باعث جلوگیری از خراب شدن خودرو و در راه ماندن شما می شود</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="estelamavarzihoshmand">استعلام عوارضی هوشمند</string>
+    <string name="avarezifromweb">استعلام عوارضی از طریق وب</string>
+    <string name="getavarezi">دریافت عوارضی خودرو</string>
+
+    <string name="avarezi_titile">عوارضی خودرو</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="khalafi">دریافت خلافی</string>
+    <string name="nomremanfi">دریافت نمره منفی</string>
+    <string name="addcar">ثبت مشخصات خودرو</string>
+    <string name="cardetails">مشخصات خودرو</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="showkhalafilist">تاریخچه خلافی</string>
+    <string name="shownomrelist">تاریخچه نمره منفی</string>
+    <string name="masiryabi">مسیر یابی</string>
+    <string name="abutus">درباره ما</string>
+    <string name="nav_chhanel">کانال اخبارخودرو</string>
+    <string name="exit">خروج</string>
+
+    <!--<string name="warningpardakht">توجه داشته باشید که پس از پرداخت،اطلاعات شما با تاخیر حداقل 72 ساعت&#xA; در سایت راهور به ثبت خواهند رسید پس اگر از پرداخت&#xA; مطمئن هستید پرداخت را انجام بدید.</string>-->
+    <string name="warningpardakht"><b>توجه داشته باشید که پس از پرداخت، اطلاعات شما با تاخیر
+        <font Color="#A60316">حداقل 72 ساعت تا یک هفته و حداکثر دوماه</font>
+        در سایت راهور به ثبت خواهد رسید. اگر از پرداخت به این روش آگاه هستید می توانید نسبت به پرداخت اقدام کنید. پس از پرداخت مشخصات رسید را حتما ذخیره(عکس) کنید.</b>
+    </string>
+    <string name="how_to_khalafi">برای دریافت خلافی از طریق اینترنت شما نیاز به شماره باکد پستی دارید که مانند عکس زیر میتوانید از کارت خودرو خود آنرا پیدا کنید.</string>
+    <string name="how_to_khalafi1">ودر خودروهای جدید مطابق عکس زیر:</string>
+    <!-- TODO: Remove or change this placeholder text -->
+
+    <string name="hint_name">نام وسيله</string>
+    <string name="hint_barcode">شماره بارکد پستی</string>
+    <string name="hint_meli">شماره ملی راننده</string>
+    <string name="hint_motor">شماره موتور</string>
+    <string name="hint_shasi">شماره شاسي</string>
+    <string name="hint_vin">شماره Vin</string>
+    <string name="btn_sign">ثبت</string>
+
+
+    <string name="sub_head_text_input">پر کردن بارکد پستی برای دریافت خلافی و شماره گواهینامه برای دریافت نمره منفی ضروری است.</string>
+    <string name="how_to_khalafi2">همچنین شما می توانید با ثبت مشخصات خودرو خود در بخش ثبت مشخصات خودرو در نرم افزار اطلاعات را ذخیره کنید تا برای گرفتن خلافی و یا نمره منفی همیشه اطلاعات خودرو شما در نرم افزار موجود باشد.</string>
+    <string name="how_to_khalafi3">همچنین طبق گفته سایت راهور :\n
+محتویات این بخش ازسایت آفلاین بوده وبه هیچ وجه به بانک اطلاعاتی پلیس راهورمتصل نمی باشد و یک نسخه بروزرسانی شده با تاریخ مندرج زیر ، از سایت اجرائیات پلیس راهور می باشد\n
+بدلیل حجم بالای داده هاوعدم ارتباط آنلاین به بانک اصلی ،درحال حاضربهنگام رسانی اطلاعات بصورت هفتگی مصوب واجراگردیده است.\n
+به استناد قانون جرائم رایانه ای باسوءاستفاده کنندگان ،متخلفین ومزاحمین سایبری برخوردقانونی خواهدشد.\n
+بعد از استعلام میزان تخلفات می توانید از طریق ارتباط با درگاه بانک ملی و با استفاده از شناسه قبض و شناسه پرداخت اقدام به پرداخت مبلغ جرائم خود نمائید .\n
+توجه : در صورت پرداخت مبلغ جرائم از طریق این سایت اطلاعات با تاخیر 72 ساعت در سامانه مرکزی پلیس راهور درج خواهد شد که در بروزرسانی بعدی اطلاعات تخلفات سایت قابل رویت خواهد بود . \n</string>
+    <string name="entergovahi">ورود شماره گواهینامه</string>
+    <string name="how_to_nomre">برای دریافت نمره منفی نیاز به شماره گواهینامه دارید که می توانید طبق عکس زیر آنرا در کارت گواهینامه خود پیدا کنید:</string>
+    <string name="how_to_nomre3">همچنین طبق گفته سایت راهور :\n
+هموطن گرامی :\n
+محتویات این بخش ازسایت آفلاین بوده وبه هیچ وجه به بانک اطلاعاتی پلیس راهورمتصل نمی باشد و یک نسخه بروزرسانی شده باتاریخ مندرج زیر،ازسامانه اجرائیات پلیس راهورمی باشد.\n
+بدلیل حجم بالای داده ها و عدم ارتباط آنلاین به بانک اصلی ، در حال حاضر بهنگام رسانی اطلاعات بصورت هفتگی مصوب و اجرا گردیده است .\n
+به استناد قانون جرائم رایانه ای باسوءاستفاده کنندگان ،متخلفین ومزاحمین سایبری برخوردقانونی خواهدشد.\n
+برای استعلام پیامکی نمره منفی شماره گواهینامه را به شماره پیامک 1101202020 ارسال فرمائید.\n
+    </string>
+    <string name="get_avarezi">پرداخت عوارضی</string>
+    <string name="vorodbarcode">ورود بارکد 8 یا 9 رقمی</string>
+    <string name="entekhabbarcode">انتخاب بارکد خودرو:</string>
+    <string name="selectcar">انتخاب خودرو</string>
+    <string name="estelamkhalafi">استعلام خلافی</string>
+    <string name="fromweb">از طریق وب</string>
+    <string name="getonlywithvbarcode">* دریافت خلافی تنها با شماره بارکد پستی که پشت کارت ماشین قرار داره امکان پذیر هست</string>
+    <string name="systemmessage">پیام سیستم</string>
+    <string name="khalafinotfound">اطلاعات مربوط به تخلف خوروی شما تا این تاریخ در سایت راهور 120 یافت نگردیده است</string>
+    <string name="getkhalafiagain">دریافت دوباره خلافی</string>
+    <string name="errorincaptcha">خطا در ورود کد امنیتی</string>
+    <string name="tryagin">تلاش دوباره</string>
+    <string name="inputinformation">ورود اطلاعات</string>
+    <string name="sakhainfor">اطلاعات سامانه سخا</string>
+    <string name="inputsakhainform">جهت مشاهده خلافی های خودرو باید وارد سامانه سخا شوید.کد ملی و رمز عبور سامانه سخای خود را وارد کنید.</string>
+    <string name="inputcodemeli">ورود کد ملی</string>
+    <string name="passwords">رمز عبور</string>
+    <string name="reminderusepass">اطلاعات ورود را به خاطر بسپار</string>
+    <string name="rigisterinsakha">در صورتی که قبلا در سامانه سخا ثبت نام نکرده اید از طریق دکمه زیر می توانید نسبت به ثبت نام اقدام کنید.</string>
+    <string name="forgorpass">فراموشی رمز عبور</string>
+    <string name="getnewkhalafi">ازطریق منو و گزینه دریافت خلافی می توانید خلافی جدید خود را دریافت کنید تا لیست پرشود</string>
+    <string name="tarikhchekhalafiempty">تاریخچه خلافی خالی است.</string>
+    <string name="aboutustext">این نرم افزار برای راحتی کار شما طراحی شده و شما می توانید هرگونه نظر و پیشنهاد خود را برای ماارسال کنید تا در ارتقاء نرم افزار مارایاری کنید.</string>
+    <string name="aboutuskhosh">نرم افزار را تنها از مارکت های معتبر دانلود کنید.و از دانلود نرم افزار به عناوین مختلف خودداری کنید.اگر از استفاده از نرم افزار راضی هستید لطفا با ثبت امتیاز خود در مارکتی که نرم افزار را دانلود کرده اید مارا خوشحال کنید.</string>
+    <string name="acceptsharayet">با استفاده از نرم افزار کاربر شرایط استفاده از آن رامی پذیرد ومسئول هرگونه استفاده صحیح یا ناصحیح از نرم افزار خود کاربر می باشد.</string>
+    <string name="thankyoutext">همواره آخرین نسخه نرم افزار را از مارکت ها دانلود کنید تا مشکلات و باگ های گزارش شده آن برطرف شده باشد.از این که ما را انتخاب کرده اید از شما سپاس گزاریم.</string>
+    <string name="pishfarz">پیش فرض</string>
+    <string name="delete">حذف</string>
+    <string name="edit">ویرایش</string>
+    <string name="listisempty">لیست خالی است</string>
+    <string name="insercardfrombutton">از طریق کلیک روی دکمه زیر یک خودرو ثبت کنید تا بتوانیداطلاعات وارد شده رادر قسمت های مختلف برنامه بدون نیاز به وارد کردن دوباره استفاده کنید</string>
+    <string name="send">ارسال</string>
+    <string name="contactusewithtel">ارتباط از طریق تلگرام</string>
+    <string name="sendemail">ارسال ایمیل</string>
+    <string name="newversion">نسخه جدید</string>
+    <string name="infoaboutnewber">اطلاعات نسخه جدید</string>
+    <string name="downloadd">دانلود</string>
+    <string name="bikhial">بی خیال</string>
+    <string name="entershomaregovahi">شماره گواهینامه خودرا وارد کنید:</string>
+    <string name="estelamhoshmandnomre">استعلام هوشمند نمره منفی</string>
+    <string name="getnegativefromweb">استعلام نمره منفی ازطریق وب</string>
+    <string name="estelamnomremanfi">استعلام نمره منفی</string>
+    <string name="register">ثبت نام</string>
+    <string name="defaulttxt">پیش فرض</string>
+    <string name="shomaregovahinname">شماره گواهینامه</string>
+    <string name="govaginame9ragham">شماره گواهی نامه بیشتر از 9 رقم است</string>
+    <string name="codemeli10ragham">کد ملی باید 10 رقم باشد.</string>
+    <string name="inputpassword">رمز را وارد کنید</string>
+    <string name="nodatarecorde">داده ای ثبت نشده</string>
+    <string name="moyasarnistpardakhtghabz">امکان پرداخت قبض هایی که شماره قبض ندارند میسر نیست.برای پرداخت این قبض ها و اطمینان از صحت پرداخت به پلیس +10 مراجعه کنید.</string>
+    <string name="barcode8ta10ragham">شماره کارت باید 8 الی 10 رقم باشد</string>
+    <string name="tedadnomremanfi">تعداد نمره منفی</string>
+    <string name="tedadtakhalof">تعداد تخلف</string>
+    <string name="tarikhdaryaft">تاریخ دریافت :</string>
+    <string name="ErrorShologhi">مشکلی در سامانه راهور وجود دارد لطفا دوباره تلاش کنید یا از طریق گزینه وب اقدام کنید، اگر بعد از چند تلاش به نتیجه نرسیدید لطفا ساعات بعدی مراجعه کنید.</string>
+    <string name="Faghatkhod">کاربر گرامی طبق قانون پلیس راهور، شما تنها قادر به استعلام تخلفات وسایل نقلیه خود می باشید. </string>
+    <string name="ErrorVPn">خطا کد 6.ارتباط با سرور قطع شده است.چنانچه از وی پی ان استفاده می کنید آنرا قطع کرده و دوباره تست کنید.اگر دوباره با همین خطا مواجه شدید ساعاتی بعد تلاش کنید</string>
+    <string name="Error429"><![CDATA[ تعداد در خواست ها به سرور بسیار بالا می باشد.<br/> +
+               اگر بااینترنت گوشی وصل شده اید یکبار گوشی را در حالت پرواز قرار دهید و دوباره با وصل شدن اینترنت تست کنید<br/><br/>
+              اگراز طریق مودم وصل شدید یکبار مودم را خاموش و روشن کنید و دوباره تست کنید
+              <br/> ]]></string>
+    <string name="ErrorGP">برای استفاده از برنامه حتما باید گوگل پلی نصب باشد.</string>
+    <string name="Error0">پاسخی از سرور دریافت نشد. لطفا چند ساعت بعد تلاش کنید.</string>
+    <string name="SERVER_DISCONNECTED">سرور در درسترس نیست ساعتی بعد مراجعه کنید</string>
+    <string name="wrong_ip">سایت راهور فقط با آی پی ایران در دسترس است لطفا فیلتر شکن خود را خاموش کنید، چنانچه از فیلتر شکن استفاده نمیکنید یکبار گوشی را در حالت پرواز قرار دهید تا آی پی جدید دریافت کنید </string>
+    <string name="noOlderSdk">این روش  فقط برای اندروید 5.1 و بالاتر در درسترس است.</string>
+    <string name="TimeError">لطفا بین هر درخواست یک دقیقه صبر کنید</string>
+    <string name="ErrorDevice">مشکلی پیش آمده، اگر نسخه اندروید شما پایین تر از 8 هست لطفا از طریق گزینه وب اقدام به دریافت خلافی کنید.در غیر اینصورت ساعاتی بعد مراجعه کنید.</string>
+    <string name="FirstShowMessage"><![CDATA[ شما در این برنامه می توانید از طریق بارکدپستی اقدام به دریافت خلافی خودرو یا موتور سیکلت خود کنید.
+            <br/>همچنین با داشتن شماره گواهینامه در قسمت دریافت نمره منفی میتوانید نمره منفی گواهینامه خود را دریافت کنید<br/>
+            <br/>این نرم افزار کاملا رایگان می باشد و بدون دریافت هزینه اضافی است. فقط گاهی به شما تبلیغ نمایش داده می شود."+"<br/>
+            لطفا برای ادامه ارائه خدمات رایگان به شما لطفا بعد از رضایت از برنامه به ما امتیاز دهید<br/>
+            "در صورت هرگونه مشکل در برنامه میتوانید از طریق پشتیبانی اطلاع دهید تا در کوتاه ترین زمان ممکن مشکل برطرف شود.
+            <br/>]]></string>
+    <string name="FirstShowMessageManfi"><![CDATA[ شما با استفاده از شماره گواهینامه میتوایند اقدام به دریافت نمره منفی خود کنید.<br/>نظرات و پیشنهادات شما همیشه باعث دلگرمی مااست.
+    <br/>]]></string>
+    <string name="KhalafiProblem"><![CDATA[سرویس استعلام از سمت راهور دچار اختلال است.
+            <br/>لطفا از طریق وب اقدام به دریافت خلافی یا نمره منفی کنید.
+            <br/>در صورت رفع مشکل و پایدار شدن سیستم، ما به سرعت نرم افزار رو آپدیت خواهیم کرد
+            ]]></string>
+
+    <string name="helpkhalafimain"><![CDATA[✔کاربر گرامی دریافت خلافی تنها با استفاده از بارکد پستی وسیله نقلیه که در پشت کارت وسیله  موجوده امکان پذیر است
+                <br/> ✔️ دریافت خلافی با استفاده از پلاک یا  VIN
+                ]]>وسیله به صورت آنلاین امکان پذیر نیست</string>
+
+    <string name="showavazrezsite">نمایش سایت استعلام عوارضی</string>
+    <string name="daterecived">تاریخ دریافت :</string>
+    <string name="areyousuretodeletevio">برای پاک کردن تاریخچه این خلافی مطمئن هستید؟</string>
+    <string name="areyousuredeletehistory">برای پاک کردن این تاریخچه مطمئن هستید؟</string>
+    <string name="youwantdeletethiscar">برای پاک کردن اطلاعات این خودرو مطمئن هستید؟</string>
+
+    <string name="yes">بله</string>
+    <string name="noo">خير</string>
+    <string name="okk">باشه</string>
+
+    <string name="version">نسخه : </string>
+    <string name="lamsforexit">لطفا برای خروج دوبار دکمه برگشت را دوباره لمس کنید</string>
+    <string name="pref_locale">localevalue</string>
+    <string name="rateapp">امتیاز دادن</string>
+    <string name="chglang">تغییر زبان</string>
+    <string name="select_language">انتخاب زبان</string>
+    <string name="you_can_selec">لطفا زبان برنامه را از بین زبان های فارسی و انگلیسی انتخاب کنید.</string>
+    <string name="securitynottue">کد امنیتی وارد شده درست نمی باشد</string>
+    <string name="pleasewaite"><![CDATA[لطفا صبور باشید<br/>نرم افزار در حال دریافت<br/> اطلاعات است...]]></string>
+    <string name="pleasewait2"><![CDATA[لطفا صبر کنید<br/> در حال برقراری ارتباط...]]></string>
+    <string name="ramzyacodeshtebah">رمز عبور یا کد ملی اشتباه است.</string>
+    <string name="ratethisapp"><![CDATA[✅ کاربر گرامی لطفا برای حمایت از برنامه و ادامه استفاده رایگان از آن"
+                                            <font Color=#F6041F><b> به ما امتیاز دهید.</b></font>
+                                            <br>شما همواره می توانید خلافی های خود را به صورت رایگان مشاهده و ذخیره کنید.
+                                            <br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⭐️⭐️⭐️⭐️⭐️]]></string>
+    <string name="ratenow">امتیاز میدم</string>
+    <string name="ratelater">بعدا</string>
+    <string name="plsinsert">برای دریافت خلافی 8 یا 9 رقم بارکد حتما باید وارد شود</string>
+    <string name="insergovahi">برای دریافت نمره منفی  9 رقم گواهینامه حتما باید وارد شود</string>
+    <string name="yadavar_help_titr">راهنمای یادآور</string>
+    <string name="btn_sign_up">ثبت</string>
+    <string name="tarikhchenomremanfi">تاریخچه نمره منفی</string>
+    <string name="tarikhchekhalafi">تاریخچه خلافی</string>
+    <string name="contactuswithemailortel">ارتباط با ما از طریق تلگرام و ایمیل</string>
+    <string name="resource">منابع استفاده شده:</string>
+    <string name="allresource">اطلاعات موجود در برنامه همگی از تخصص و تجربیات کارشناسان همراه تیم برنامه نویس آبی جمع آوری و استفاده شده است. در ضمن سایت های داخل برنامه همگی به خارج از برنامه ارجاع داده شده اند و تنها برای معرفی و استفاده راحت کاربران ذکر شده اند.</string>
+    <string name="programming">طراحی و برنامه نويس : گروه برنامه نویس آبی</string>
+    <string name="backupdatabase">از دیتابیس برنامه فایل پشتیبان می گیرد.</string>
+    <string name="restorebackup">باز گردانی فایل پشتیبان</string>
+    <string name="alertbackup">توجه کنید : فایل پشتیبان جاگزین اطلاعات ذخیره شده کنونی میشود و اطلاعات کنونی شما از دست میرود.</string>
+    <string name="backupingdata">پشتیبان گیری از اطلاعات</string>
+    <string name="setting">تنظیمات</string>
+    <string name="kilometrtehshode">کیلومتر طی شده خودرو: </string>
+    <string name="kmm"> کیلومتر </string>
+    <string name="kmteyshodenotvared">کیلومتر طی شده: وارد نشده</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="diplocar">خودروهای سیاسی یا دیپلمات</string>
+    <string name="servicecar">خودروهای سرویس یا خدمات</string>
+    <string name="gozermobaghat">خودروهای پلاک گذر موقت</string>
+    <string name="setadkol">خودروهای ستاد کل نیروهای مسلح</string>
+    <string name="vezaratdefa">خودروهای وزارت دفاع</string>
+    <string name="arteshcar">خودروهای ارتش</string>
+    <string name="najacar">خودروهای ناجا</string>
+    <string name="irgccar">خودروهای سپاه پاسداران</string>
+    <string name="tashrifatcar">خودروهای تشریفات</string>
+    <string name="dolaticar">خودروهای دولتی</string>
+    <string name="keshavarzicar">خودروهای ادوات کشاورزی</string>
+    <string name="omomicar">خودروهای تاکسی</string>
+    <string name="malolancar">خودروهای معلولان</string>
+    <string name="omimiacrs">خودروهای عمومی</string>
+
+    <string name="andd"> و </string>
+    <string name="allowpress">داریم. لطفا در دیالوگ بعدی  با کلیک بروی گزینه Allow این دسترسی هارو قبول کنید تا نرم افزار به درستی کار کند</string>
+    <string name="weneedforwork">ما براي درست کار کردن برنامه احتياج به دسترسي هاي : </string>
+    <string name="writingtorxt">نوشتن در کارت حافظه</string>
+    <string name="bybackuping"><![CDATA[با گرفتن پشتیبان،اطلاعات قبلی که از آنها پشتیبان گرفته اید پاک خواهند شد و اطلاعات جدید جایگزین می شوند؟<br> آیا مطمئن هستید؟<br>]]></string>
+    <string name="restorebackup2"><![CDATA[باانجام بازگردانی اطلاعات تمامی اطلاعات ثبت شده توسط کاربر تا این لحظه پاک شده و اطلاعات جدید جایگزین میشود<br>آیا مطمئن هستید؟<br>]]></string>
+    <string name="allowinsetting">برای پشتیبان گیری و بازگرداندن آن نیاز به دسترسی به حافظه هست که شما این دسترسی را غیرفعال کردید از طریق کلیک روی دکمه روبرو آنرا از طریق بخش تنظیمات و کلیک روی بخش مجوزها فعال کنید.</string>
+    <string name="permission_title_rationale">نیاز به مجوز دارد</string>
+    <string name="permission_write_storage_rationale">برای ذخیره داده مجوز خواندن حافظه مورد نیاز است.</string>
+    <string name="cancel">کنسل</string>
+    <string name="open">بازکردن</string>
+    <string name="backupsucced">پشتیبان گیری با موفقیت انجام شد.</string>
+    <string name="backuperror">متاسفانه امکان پشتیبان گیری نیست.</string>
+    <string name="notbackupyet">شما تاکنون از اطلاعات خود پشتیبانی نگرفته اید.</string>
+    <string name="restorysucced">بازنشانی اطلاعات با موفقیت انجام شد.</string>
+    <string name="erroronrestore">متاسفانه امکان بازنشانی اطلاعات وجود ندارد</string>
+    <string name="pleasewaitt">لطفا صبر کنید تا صفحه بارگزاری شود...</string>
+    <string name="pleaseselectonapp">لطفا يک نرم افزار خدمت رسان را انتخاب کنيد</string>
+    <string name="emailnotinstall">ايميل شما نصب نيست</string>
+    <string name="pelakyabsoft">نرم افزار پلاک ياب</string>
+    <string name="klmdigar">کیلومتردیگر</string>
+    <string name="tavizdar">تعویض در</string>
+    <string name="nextmont">ماه دیگر</string>
+    <string name="tarikhyadavar">تاریخ یادآور</string>
+    <string name="pelakrezerv"><![CDATA[تمام حروف این پلاک رزو استان<font Color=\'#000\'> </font><font Color=#3366bb>]]></string>
+    <string name="andcity"><![CDATA[</font><font Color=\'#000\'> و  شهر </font><font Color=\'#ff0000\'>]]></string>
+    <string name="letter">&#160;حرف&#160;</string>
+    <string name="rezervostan">این پلاک رزو  استان</string>
+    <string name="inpelakbarayeostan">این  پلاک برای  استان</string>
+    <string name="andicity">و  شهر</string>
+    <string name="allproviance">تمام استان ها </string>
+    <string name="astt">&#160;است&#160;</string>
+    <string name="ostanha">استانها</string>
+    <string name="pelakkhodro">پلاک خودرو</string>
+</resources>

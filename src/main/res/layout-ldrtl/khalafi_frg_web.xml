@@ -1,0 +1,628 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrve"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context="com.blueprogrammer.khalafikhodro.fragment.KhalafiFrgSecond">
+        <WebView
+            android:id="@+id/webviewkhalafi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:visibility="visible"
+
+            />
+        <FrameLayout
+            android:id="@+id/ad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:gravity="center" />
+
+        <RelativeLayout
+            android:id="@+id/relshomarekhodro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_below="@+id/ad"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/backgroundrel"
+            android:paddingBottom="5dp"
+            android:visibility="visible">
+
+            <RelativeLayout
+                android:id="@+id/relheader"
+                android:layout_width="match_parent"
+                android:layout_height="70dp">
+
+                <TextView
+                    android:id="@+id/header"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:background="@drawable/backgroundrelheader"
+                    android:gravity="center"
+                    android:text="@string/vorodbarcode"
+                    android:textColor="@color/white"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/help"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginEnd="10dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/ic_helps" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/selectlnl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/relheader"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="5dp"
+                android:gravity="start"
+                android:orientation="horizontal"
+                android:weightSum="10">
+
+                <TextView
+                    android:layout_width="0.0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="5"
+                    android:text="@string/entekhabbarcode"
+                    android:textColor="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnselectCar"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="3dp"
+                    android:layout_weight="5"
+                    android:textAllCaps="false"
+                    android:backgroundTint="@color/colorPrimaryDark"
+                    android:gravity="center"
+                    android:text="@string/selectcar"
+                    android:textColor="#fff"
+                    app:backgroundTint="@color/colorPrimaryDark" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/barcodeliner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/selectlnl"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:foregroundGravity="right"
+                android:gravity="end"
+                android:orientation="horizontal"
+                android:weightSum="10">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/txtinputkartmashin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="9"
+                    app:errorTextAppearance="@style/MyErrorText"
+                    app:hintEnabled="false">
+
+                    <EditText
+                        android:id="@+id/kartmashininp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/header"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:background="@drawable/edit_text_design"
+                        android:gravity="center"
+                        android:hint="@string/inputbarcode"
+                        android:imeOptions="actionDone"
+                        android:inputType="text"
+                        android:maxLength="10"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <ImageView
+                    android:id="@+id/imgbarcodescanner"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/barcode_scan" />
+            </LinearLayout>
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnfiresite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/barcodeliner"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:textAllCaps="false"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/btn_green"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="@string/estelamkhalafi"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/linerweb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/btnfiresite"
+                android:orientation="horizontal"
+                android:paddingEnd="6dp"
+                android:weightSum="1">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnnocaptcha5"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginBottom="10dp"
+                    android:textAllCaps="false"
+                    android:layout_weight="1"
+                    android:background="@drawable/btn_grey"
+                    android:gravity="center"
+                    android:layout_marginTop="5dp"
+                    android:paddingBottom="10dp"
+                    android:text="@string/fromweb"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/linerweb"
+                android:orientation="horizontal"
+                android:paddingEnd="6dp"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/noktedaryaftkhalafi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:paddingEnd="5dp"
+                    android:text="@string/getonlywithvbarcode"
+                    android:textColor="@color/colorAccent2"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/relnofound"
+            android:layout_centerHorizontal="true"
+            android:layout_width="match_parent"
+            android:layout_marginTop="15dp"
+            android:paddingBottom="5dp"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_below="@+id/ad"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:background="@drawable/backgroundrel"
+            android:layout_height="wrap_content"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/headernotfound"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:gravity="center"
+                android:text="@string/systemmessage"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:background="@drawable/backgroundrelheader"/>
+            <TextView
+                android:id="@+id/txtnotfound"
+                android:layout_width="wrap_content"
+                android:layout_below="@+id/headernotfound"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:lineHeight="32dp"
+                android:textColor="@color/black"
+                android:text="@string/khalafinotfound"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnretry"
+                android:paddingBottom="10dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:background="@drawable/btn_green"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:layout_below="@+id/txtnotfound"
+                android:text="@string/getkhalafiagain"
+                android:layout_centerHorizontal="true"
+                android:textColor="@color/white"
+                />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/relcaptchawrong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/ad"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:background="@drawable/backgroundrel"
+            android:paddingBottom="10dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/headerwrongcaptcha"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:background="@drawable/backgroundrelheader"
+                android:gravity="center"
+                android:text="@string/errorincaptcha"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtcpatchawrong"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/headerwrongcaptcha"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:text="کد امنیتی وارد شده درست نمی باشد" />
+
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btngetcaptcha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txtcpatchawrong"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="5dp"
+                android:padding="20dp"
+                android:text="@string/tryagin"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/colorAccent" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/relgroupcaptcha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/ad"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:background="@drawable/backgroundrel"
+            android:paddingBottom="5dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/headercaptcha"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:background="@drawable/backgroundrelheader"
+                android:gravity="center"
+                android:text="@string/inputinformation"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/imgcaptcha"
+                android:layout_width="250dp"
+                android:layout_height="120dp"
+                android:layout_below="@+id/headercaptcha"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp" />
+
+            <EditText
+                android:id="@+id/captchainput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/imgcaptcha"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/edit_text_design"
+                android:gravity="center"
+                android:imeOptions="actionDone"
+                android:inputType="text"
+                android:maxLength="7"
+                android:maxLines="1"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnsubmit"
+                android:layout_width="378dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/captchainput"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="3dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/btn_green"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="@string/khalafi"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+
+        <RelativeLayout
+            android:id="@+id/relsakha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/ad"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_marginTop="5dp"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:layout_marginBottom="15dp"
+            android:background="@drawable/backgroundrel"
+            android:paddingBottom="5dp"
+            android:visibility="gone">
+
+            <RelativeLayout
+                android:id="@+id/relheadersakhakhalafi"
+                android:layout_width="match_parent"
+                android:layout_height="70dp">
+
+                <TextView
+                    android:id="@+id/headersakhakhalafi"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:background="@drawable/backgroundrelheader"
+                    android:gravity="center"
+                    android:text="@string/sakhainfor"
+                    android:textColor="@color/white"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/hoshdarsakha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/relheadersakhakhalafi"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="5dp"
+                android:foregroundGravity="right"
+                android:gravity="end"
+                android:layoutDirection="rtl"
+                android:orientation="horizontal"
+                >
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/inputsakhainform"
+                    android:textColor="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+
+            <LinearLayout
+                android:id="@+id/vorodetelaatlin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/hoshdarsakha"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:foregroundGravity="right"
+                android:gravity="start"
+                android:orientation="vertical"
+                >
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/txtinputcodmeli"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layoutDirection="rtl"
+                    app:errorTextAppearance="@style/MyErrorText"
+                    app:hintEnabled="false">
+
+                    <EditText
+                        android:id="@+id/codemeli"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/headersakhakhalafi"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:background="@drawable/edit_text_design"
+                        android:gravity="center"
+                        android:hint="@string/inputcodemeli"
+                        android:imeOptions="actionDone"
+                        android:inputType="number"
+                        android:maxLength="10"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/txtinputramz"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="7dp"
+                    app:passwordToggleEnabled="true"
+                    app:errorTextAppearance="@style/MyErrorText"
+                    app:hintEnabled="false">
+
+                    <EditText
+                        android:id="@+id/ramzsakha"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/codemeli"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:background="@drawable/edit_text_design"
+                        android:gravity="center"
+                        android:hint="@string/passwords"
+                        android:imeOptions="actionDone"
+
+                        android:inputType="textPassword"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <CheckBox
+                    android:id="@+id/chkremain"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/reminderusepass"/>
+
+
+            </LinearLayout>
+
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnfiresiteSakha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/vorodetelaatlin"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/btn_green"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="@string/estelamkhalafi"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+
+
+
+
+
+            <LinearLayout
+                android:id="@+id/texthoshdqarsabtsakha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/btnfiresiteSakha"
+                android:orientation="horizontal"
+                android:paddingEnd="6dp"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/noktedaryaftkhalafi2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:paddingEnd="5dp"
+                    android:text="@string/rigisterinsakha"
+                    android:textColor="@color/grey_leaf_dark"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/linerwebsakha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/texthoshdqarsabtsakha"
+                android:orientation="horizontal"
+                android:paddingEnd="6dp"
+                android:weightSum="1">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnsabtnamsakha"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/btn_grey"
+                    android:gravity="center"
+                    android:layout_marginTop="5dp"
+                    android:paddingBottom="10dp"
+                    android:text="ثبت نام"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_below="@+id/linerwebsakha"
+                android:layout_height="wrap_content"
+                android:paddingStart="2dp"
+                >
+                <TextView
+                    android:id="@+id/forgotpasswordstext"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:paddingEnd="5dp"
+                    android:clickable="true"
+                    android:layout_marginBottom="5dp"
+                    android:text="@string/forgorpass"
+                    android:textColor="@color/grey_button_selected"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+
+
+
+
+    </RelativeLayout>
+
+</ScrollView>

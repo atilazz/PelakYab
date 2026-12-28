@@ -1,0 +1,152 @@
+<androidx.cardview.widget.CardView
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    card_view:cardCornerRadius="4dp"
+    android:gravity="end"
+    android:layout_marginEnd="10dp"
+    card_view:cardPreventCornerOverlap="false"
+    android:layout_marginStart="10dp"
+    android:layout_marginTop="10dp">
+    <ImageView
+        android:src="@drawable/backgranav"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        />
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="bottom|end">
+
+        <ImageView
+            android:id="@+id/carlogo"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginEnd="10dp"
+            android:src="@drawable/ic_car"
+            android:layout_marginTop="5dp"
+            android:layout_alignParentTop="true"
+            android:contentDescription="car"
+            android:gravity="start"
+            android:layout_alignParentStart="true"
+            />
+
+
+        <TextView
+            android:id="@+id/cardtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_marginStart="93dp"
+            android:paddingStart="5dp"
+            android:paddingEnd="10dp"
+            android:text="نام وسیله : پراید"
+            android:layout_marginTop="8dp"
+            android:textColor="#2F2F2F"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtpelak"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_below="@+id/cardtitle"
+            android:layout_marginStart="92dp"
+            android:paddingStart="5dp"
+            android:paddingEnd="10dp"
+            android:text="پلاک ایران 32 الف 46"
+            android:textColor="#CECECE"
+            android:textSize="15sp" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/cardtitle"
+            android:orientation="vertical">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/cardtitle"
+                android:layout_marginTop="28dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btncarDelete"
+                    android:layout_width="60dp"
+                    android:layout_height="40dp"
+                    android:layout_toStartOf="@+id/btncarEdit"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:background="?android:attr/selectableItemBackground"
+                    android:text="@string/delete"
+                    android:textColor="@color/white" />
+
+                <Button
+                    android:id="@+id/btncarEdit"
+                    android:layout_width="60dp"
+                    android:layout_height="40dp"
+                    android:layout_alignParentEnd="true"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginEnd="5dp"
+                    android:layout_marginBottom="3dp"
+                    android:background="?android:attr/selectableItemBackground"
+                    android:text="@string/edit"
+                    android:textColor="@color/white" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/cardtitle"
+                android:orientation="horizontal">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@+id/cardtitle"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btngetnomre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="65dp"
+                        android:layout_toStartOf="@+id/btngetkhalafi"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:text="@string/nomremanfi"
+                        android:textColor="@color/white" />
+
+                    <Button
+                        android:id="@+id/btngetkhalafi"
+                        android:layout_width="wrap_content"
+                        android:layout_height="65dp"
+                        android:layout_alignParentEnd="true"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginEnd="5dp"
+
+                        android:layout_marginBottom="3dp"
+                        android:background="?android:attr/selectableItemBackground"
+                        android:text="@string/khalafi"
+                        android:textColor="@color/white" />
+                </RelativeLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+
+
+
+
+
+    </RelativeLayout>
+
+
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrads"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="#a9b3b6"
+    android:scrollbars="none">
+<RelativeLayout 
+    android:id="@+id/relads"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:background="#a9b3b6"
+    android:orientation="vertical"
+    android:weightSum="10" >
+    <ImageView
+            android:id="@+id/adsdd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/ic_launcher" 
+            android:layout_marginTop="20dp"
+            android:layout_centerHorizontal="true"/>
+
+    <Button
+        android:id="@+id/butdownlos"
+        style="@style/ButtonRed"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/adsdd"
+		android:layout_centerVertical="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="22dp"
+        android:text="دانـــــــــلود" />
+
+</RelativeLayout>
+</ScrollView>

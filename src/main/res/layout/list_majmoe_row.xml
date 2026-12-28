@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="rtl"
+    android:layout_marginTop="3dp"
+    android:layout_marginEnd="10dp"
+    android:layout_marginStart="10dp"
+    android:paddingBottom="16.0dip">
+
+  <LinearLayout
+      android:layout_width="fill_parent"
+      android:layout_height="64.0dip"
+      android:layoutDirection="ltr"
+      android:orientation="horizontal"
+      android:weightSum="100.0">
+
+    <TableLayout
+        android:layout_width="match_parent"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:layout_height="match_parent">
+
+      <TableRow
+          android:layout_width="match_parent"
+          android:layout_weight="2"
+          android:layout_gravity="center"
+          android:gravity="center"
+          android:paddingBottom="10dp"
+          android:paddingTop="10dp"
+          android:layout_height="match_parent" >
+
+        <TextView
+            android:id="@+id/txttedadkol"
+            android:layout_weight="1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/md_grey_900"
+            android:text="تعداد تخلف : 33 عدد" />
+
+        <TextView
+            android:id="@+id/txtjamekol"
+            android:layout_weight="1"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@color/md_grey_900"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="جمع کل: 19,950,000 تومان" />
+
+
+      </TableRow>
+    </TableLayout>
+  </LinearLayout>
+</androidx.cardview.widget.CardView>

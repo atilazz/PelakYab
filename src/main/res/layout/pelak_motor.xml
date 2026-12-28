@@ -1,0 +1,42 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:background="#FFF"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:id="@+id/relativeLayout2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:background="#FFF"
+
+        >
+        <include layout="@layout/pelak_motor_head"/>
+
+
+    </RelativeLayout>
+    <FrameLayout
+        android:id="@+id/ad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_gravity="top"
+        android:layout_below="@+id/relativeLayout2"
+        android:visibility="gone"
+        />
+
+    <RelativeLayout
+        android:layout_width="fill_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/ad"
+        android:layout_marginTop="8dp"
+        android:background="#FFF"
+        android:gravity="end" >
+        <include layout="@layout/motor_pelak_list"/>
+
+    </RelativeLayout>
+
+
+
+</RelativeLayout>

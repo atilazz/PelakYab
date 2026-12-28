@@ -1,0 +1,115 @@
+<androidx.cardview.widget.CardView
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    card_view:cardCornerRadius="4dp"
+    card_view:cardPreventCornerOverlap="false"
+    android:gravity="start"
+    android:layout_marginEnd="5dp"
+    android:layout_marginStart="5dp"
+    android:layout_marginTop="10dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+       android:gravity="bottom|start">
+
+        <LinearLayout
+            android:id="@+id/linlogo"
+            android:layout_width="wrap_content"
+            android:background="@drawable/backrelright"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:layout_height="90dp">
+        <ImageView
+            android:id="@+id/carlogo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/car_logo"
+            android:gravity="center"
+            android:layout_gravity="center"
+            />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/cardtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@+id/linlogo"
+            android:paddingStart="5dp"
+            android:paddingEnd="5dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:text="Title"
+            android:textColor="#000"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/cardtxtName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignBottom="@+id/cardtitle"
+            android:paddingStart="3dp"
+            android:paddingEnd="3dp"
+            android:layout_alignParentEnd="true"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp"
+            android:layout_marginEnd="3dp"
+            android:text="Kilometre Taviz"
+            android:textColor="#ea1e63"
+            android:textSize="16sp" />
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"
+            android:id="@+id/devider"
+            android:layout_below="@+id/cardtitle"
+            android:layout_toEndOf="@+id/linlogo"
+            android:background="#e7e7e7"
+            android:layout_margin="5dp" />
+        <ImageButton 
+            android:id="@+id/carDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+           	android:layout_marginBottom="3dp"
+           	android:layout_marginEnd="5dp"
+           	android:layout_marginStart="5dp"
+            android:background="@drawable/delete"
+            android:layout_alignParentEnd="true"
+            android:layout_below="@+id/devider"/>
+
+         <ImageButton 
+             android:id="@+id/carEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+           	android:layout_toStartOf="@+id/carDelete"
+             android:layout_marginTop="18dp"
+           	android:layout_marginBottom="3dp"
+           	android:layout_marginEnd="5dp"
+           	android:layout_marginStart="5dp"
+            android:background="@drawable/edit"
+            android:layout_below="@+id/devider"/>
+
+         <TextView
+             android:id="@+id/textTarikhTaviz"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:layout_toEndOf="@+id/linlogo"
+             android:layout_below="@+id/cardtitle"
+             android:paddingBottom="2dp"
+             android:paddingStart="5dp"
+             android:paddingEnd="5dp"
+             android:paddingTop="20dp"
+             android:text="Tarikh Taviz"
+             android:textColor="#ea1e63"
+             android:textSize="16sp" />
+
+    </RelativeLayout>
+
+
+
+</androidx.cardview.widget.CardView>

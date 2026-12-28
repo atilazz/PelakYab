@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:paddingEnd="5dp"
+    android:paddingBottom="10dp"
+    android:orientation="vertical"
+    android:paddingStart="5dp"
+    android:layout_height="wrap_content">
+
+
+    <TextView
+        android:layout_weight="7"
+        android:textColor="@color/redlight"
+        android:layout_width="wrap_content"
+        android:textStyle="bold"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:justificationMode="inter_word"
+        android:gravity="end"
+        android:layout_gravity="end"
+        android:lineSpacingExtra="10dp"
+        android:paddingTop="6dp"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:text="@string/yadavar_help_titr"/>
+    <TextView
+        android:textColor="@color/black_135"
+        android:layout_width="wrap_content"
+        android:textStyle="bold"
+        android:gravity="end"
+        android:layout_gravity="end"
+        android:paddingStart="6dp"
+        android:paddingEnd="6dp"
+        android:lineSpacingExtra="10dp"
+        android:paddingTop="6dp"
+        android:justificationMode="inter_word"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:layout_marginBottom="15dp"
+        android:text="@string/yadavar_msg_help"/>
+
+
+</LinearLayout>
+</ScrollView>

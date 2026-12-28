@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "artifactType": {
+    "type": "APK",
+    "kind": "Directory"
+  },
+  "applicationId": "com.blueprogrammer.pelakyab",
+  "variantName": "release",
+  "elements": [
+    {
+      "type": "SINGLE",
+      "filters": [],
+      "attributes": [],
+      "versionCode": 123,
+      "versionName": "2.5.9",
+      "outputFile": "pelakYab-release.apk"
+    }
+  ],
+  "elementType": "File"
+}

@@ -1,0 +1,74 @@
+<androidx.cardview.widget.CardView xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_view_newpelak"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    card_view:cardCornerRadius="4dp"
+    android:gravity="end"
+    card_view:cardPreventCornerOverlap="false"
+    android:layout_marginEnd="5dp"
+    android:layout_marginStart="5dp"
+    android:layout_marginTop="10dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="bottom|start">
+
+        <RelativeLayout
+            android:id="@+id/pealaklogo"
+            android:layout_width="wrap_content"
+            android:background="@drawable/greyback"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentTop="true"
+            android:gravity="start"
+            android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/pealaklogoimg"
+            android:src="@drawable/omomicar"
+            tools:ignore="ContentDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+
+            />
+        </RelativeLayout>
+
+
+        <ImageView
+            android:id="@+id/pelakasli"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="0dp"
+            android:layout_marginStart="10dp"
+            android:src="@drawable/alef"
+            tools:ignore="ContentDescription" />
+
+
+        <TextView
+            android:id="@+id/txtpealdet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@+id/pelakasli"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="7dp"
+            android:layout_marginEnd="10dp"
+            android:text="Tarikh Taviz"
+            android:textColor="#ea1e63"
+            android:textSize="13sp" />
+
+
+
+
+
+    </RelativeLayout>
+
+
+</androidx.cardview.widget.CardView>
+
+
+
+

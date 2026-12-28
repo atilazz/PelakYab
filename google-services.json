@@ -1,0 +1,63 @@
+{
+  "project_info": {
+    "project_number": "838318636487",
+    "firebase_url": "https://pelakyab-2f037.firebaseio.com",
+    "project_id": "pelakyab-2f037",
+    "storage_bucket": "pelakyab-2f037.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:838318636487:android:727cd0626bd0f031",
+        "android_client_info": {
+          "package_name": "com.blueprogrammer.pelakyab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "838318636487-8k9v6v3fihlih61r9n7cbvh0fnjsibtn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.blueprogrammer.pelakyab",
+            "certificate_hash": "2e683e3856ab16d1372946baae3c3a1570cc170c"
+          }
+        },
+        {
+          "client_id": "838318636487-tgvadkbrc207d0r3tid48s57o8dautqq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.blueprogrammer.pelakyab",
+            "certificate_hash": "31e91ca1be454fc0596e6211e491551575f75325"
+          }
+        },
+        {
+          "client_id": "838318636487-k2bq244mrffektqrttdut5q0odh06q2l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyMQDfDfT8Uc2iqWIkZPhGHaS52LXDf54"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 1
+        },
+        "appinvite_service": {
+          "status": 2,
+          "other_platform_oauth_client": [
+            {
+              "client_id": "838318636487-k2bq244mrffektqrttdut5q0odh06q2l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        },
+        "ads_service": {
+          "status": 2
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

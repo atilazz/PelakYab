@@ -1,0 +1,489 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrve"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context="com.blueprogrammer.khalafikhodro.fragment.KhalafiFrg">
+        <WebView
+            android:id="@+id/webviewkhalafi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            />
+
+        <RelativeLayout
+            android:id="@+id/relshomarekhodro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:layout_marginBottom="15dp"
+
+            android:background="@drawable/backgroundrel"
+            android:paddingBottom="5dp"
+            android:visibility="visible">
+
+            <RelativeLayout
+                android:id="@+id/relheader"
+                android:layout_width="match_parent"
+                android:layout_height="70dp">
+
+                <TextView
+                    android:id="@+id/header"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:background="@drawable/backgroundrelheader"
+                    android:gravity="center"
+                    android:text="ورود بارکد 8 یا 9 رقمی "
+                    android:textColor="@color/white"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <ImageView
+                    android:id="@+id/help"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="20dp"
+                    android:background="@drawable/ic_helps" />
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/selectlnl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/relheader"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginEnd="5dp"
+                android:foregroundGravity="right"
+                android:gravity="end"
+                android:layoutDirection="rtl"
+                android:orientation="horizontal"
+                android:weightSum="10">
+
+                <TextView
+                    android:layout_width="160dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="3"
+                    android:text="انتخاب خودرو:"
+                    android:textColor="@color/black"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/btnselectCar"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginEnd="3dp"
+                    android:layout_weight="7"
+                    android:backgroundTint="@color/colorPrimaryDark"
+                    android:gravity="center"
+                    android:text="انتخاب خودرو"
+                    android:textColor="#fff"
+                    app:backgroundTint="@color/colorPrimaryDark" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/barcodeliner"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/selectlnl"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="5dp"
+                android:foregroundGravity="right"
+                android:gravity="end"
+                android:layoutDirection="rtl"
+                android:orientation="horizontal"
+                android:weightSum="10">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/txtinputkartmashin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="9"
+                    android:layoutDirection="rtl"
+                    app:errorTextAppearance="@style/MyErrorText"
+                    app:hintEnabled="false">
+
+                    <EditText
+                        android:id="@+id/kartmashininp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_below="@+id/header"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginStart="5dp"
+                        android:layout_marginEnd="5dp"
+                        android:background="@drawable/edit_text_design"
+                        android:gravity="center"
+                        android:hint="@string/inputbarcode"
+                        android:imeOptions="actionDone"
+                        android:inputType="text"
+                        android:maxLength="10"
+                        android:textColor="@color/white"
+                        android:textSize="20sp" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <ImageView
+                    android:id="@+id/imgbarcodescanner"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:scaleType="centerInside"
+                    android:src="@drawable/barcode_scan" />
+            </LinearLayout>
+
+            <FrameLayout
+                android:id="@+id/ad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/barcodeliner"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="5dp"
+                android:gravity="center" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnfiresite"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ad"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/btn_green"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="استعلام خلافی"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:id="@+id/linearrr1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/btnfiresite"
+                android:orientation="horizontal"
+                android:weightSum="2">
+                <!--<androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnnocaptcha3"
+                    android:paddingBottom="10dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_weight="1"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginTop="10dp"
+                    android:gravity="center"
+                    android:background="@drawable/btn_green"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:text="روش سوم"
+                    android:textColor="@color/white"
+                    />-->
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnnocaptcha2"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/btn_grey"
+                    android:gravity="center"
+                    android:paddingBottom="10dp"
+                    android:text="روش دوم"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnnocaptcha1"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_alignParentLeft="true"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/btn_green"
+                    android:gravity="center"
+                    android:paddingBottom="10dp"
+                    android:text="روش اول"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/linerweb"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/linearrr1"
+                android:orientation="horizontal"
+                android:paddingEnd="6dp"
+                android:weightSum="1">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnnocaptcha5"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/btn_grey"
+                    android:gravity="center"
+                    android:paddingBottom="10dp"
+                    android:text="از طریق وب"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <!--<androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/btnnocaptcha4"
+                    android:paddingBottom="10dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:gravity="center"
+                    android:layout_weight="1"
+                    android:background="@drawable/btn_green"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textSize="15sp"
+                    android:text="روش چهارم"
+                    android:layout_alignParentStart="true"
+                    android:textColor="@color/white"
+                    />-->
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/linerweb"
+                android:orientation="horizontal"
+                android:paddingEnd="6dp"
+                android:weightSum="1">
+
+                <TextView
+                    android:id="@+id/noktedaryaftkhalafi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:paddingEnd="5dp"
+                    android:text=" * دریافت خلافی تنها با شماره بارکد پستی که پشت کارت ماشین قرار داره امکان پذیر هست"
+                    android:textColor="@color/colorAccent2"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+
+        </RelativeLayout>
+        <RelativeLayout
+            android:id="@+id/relnofound"
+            android:layout_centerHorizontal="true"
+            android:layout_width="match_parent"
+            android:layout_marginTop="15dp"
+            android:paddingBottom="5dp"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:background="@drawable/backgroundrel"
+            android:layout_height="wrap_content"
+            android:visibility="gone">
+            <TextView
+                android:id="@+id/headernotfound"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:gravity="center"
+                android:text="پیام سیستم"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:background="@drawable/backgroundrelheader"/>
+            <TextView
+                android:id="@+id/txtnotfound"
+                android:layout_width="wrap_content"
+                android:layout_below="@+id/headernotfound"
+                android:layout_marginTop="10dp"
+                android:gravity="center"
+                android:textSize="20sp"
+                android:lineHeight="32dp"
+                android:textColor="@color/black"
+                android:text="اطلاعات مربوط به تخلف خوروی شما تا  این تاریخ در سایت راهور 120 یافت نگردیده است"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"/>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnretry"
+                android:paddingBottom="10dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:background="@drawable/btn_green"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:layout_below="@+id/txtnotfound"
+                android:text="دریافت دوباره خلافی"
+                android:layout_centerHorizontal="true"
+                android:textColor="@color/white"
+                />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/relcaptchawrong"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:background="@drawable/backgroundrel"
+            android:paddingBottom="10dp"
+            android:visibility="invisible">
+
+            <TextView
+                android:id="@+id/headerwrongcaptcha"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:background="@drawable/backgroundrelheader"
+                android:gravity="center"
+                android:text="خطا در ورود کد امنیتی"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtcpatchawrong"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/headerwrongcaptcha"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp"
+                android:text="کد امنیتی وارد شده درست نمی باشد" />
+
+            <FrameLayout
+                android:id="@+id/ad1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/txtcpatchawrong"
+                android:layout_centerHorizontal="true"
+                android:layout_gravity="center_horizontal"></FrameLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btngetcaptcha"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ad1"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="5dp"
+                android:padding="20dp"
+                android:text="تلاش دوباره"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/colorAccent" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/relgroupcaptcha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginStart="@dimen/rel_khalafifrg_margin"
+            android:layout_marginTop="15dp"
+            android:layout_marginEnd="@dimen/rel_khalafifrg_margin"
+            android:background="@drawable/backgroundrel"
+            android:paddingBottom="5dp"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/headercaptcha"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:background="@drawable/backgroundrelheader"
+                android:gravity="center"
+                android:text="ورود اطلاعات"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:id="@+id/imgcaptcha"
+                android:layout_width="250dp"
+                android:layout_height="120dp"
+                android:layout_below="@+id/headercaptcha"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="10dp" />
+
+
+            <EditText
+                android:id="@+id/captchainput"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/imgcaptcha"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/edit_text_design"
+                android:gravity="center"
+                android:imeOptions="actionDone"
+                android:inputType="textCapCharacters"
+                android:maxLength="5"
+                android:maxLines="1"
+                android:textColor="@color/white"
+                android:textSize="20sp" />
+
+            <FrameLayout
+                android:id="@+id/ad2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/captchainput"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="5dp"
+                android:gravity="center" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnsubmit"
+                android:layout_width="378dp"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/ad2"
+                android:layout_centerHorizontal="true"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="1dp"
+                android:layout_marginEnd="5dp"
+                android:background="@drawable/btn_green"
+                android:gravity="center"
+                android:paddingBottom="10dp"
+                android:text="دریافت خلافی"
+                android:textColor="@color/white"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+
+    </RelativeLayout>
+
+</ScrollView>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <issue id="ClickableViewAccessibility">
+        <ignore path="src/com/blueprogrammer/pelakyab/AddCarFragment.java" />
+        <ignore path="src/com/blueprogrammer/pelakyab/EstelamTakhalofFragment.java" />
+    </issue>
+    <issue id="FieldGetter" severity="ignore" />
+    <issue id="InflateParams">
+        <ignore path="src/com/blueprogrammer/pelakyab/ExapndableClass.java" />
+        <ignore path="src/com/blueprogrammer/pelakyab/ExpandableListAdapter.java" />
+    </issue>
+    <issue id="InlinedApi">
+        <ignore path="src/com/blueprogrammer/pelakyab/MainPagerAdapter.java" />
+    </issue>
+    <issue id="JavascriptInterface">
+        <ignore path="src/com/blueprogrammer/pelakyab/EstelamNomreFragment.java" />
+    </issue>
+    <issue id="NewApi" severity="ignore" />
+    <issue id="Override" severity="ignore" />
+    <issue id="RtlHardcoded" severity="ignore" />
+    <issue id="SdCardPath" severity="ignore" />
+    <issue id="SetJavaScriptEnabled" severity="ignore" />
+</lint>

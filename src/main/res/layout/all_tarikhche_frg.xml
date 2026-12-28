@@ -1,0 +1,26 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:context=".activity.HeaderFooter"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+  <com.google.android.material.tabs.TabLayout
+      android:id="@+id/tab_layout"
+      android:layout_width="match_parent"
+      android:layout_height="60dp"
+      tools:elevation="6dp"
+      app:tabIndicatorHeight="5dp"
+      app:tabIndicatorColor="@color/white"
+      android:minHeight="130dp"
+      android:background="#89CEC8"
+      app:tabTextColor="@color/white"
+      app:tabSelectedTextColor="@color/white"
+      app:tabTextAppearance="@style/MyCustomTabTextAppearance"/>
+  <androidx.viewpager.widget.ViewPager
+      android:id="@+id/pager"
+      android:layout_width="match_parent"
+      android:layout_height="fill_parent"
+      android:layout_below="@id/tab_layout"/>
+
+</RelativeLayout>

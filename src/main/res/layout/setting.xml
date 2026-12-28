@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView  xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent">
+<RelativeLayout 
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="end"
+    android:paddingBottom="35dp"
+    android:layout_marginEnd="15dp"
+    android:layout_marginStart="15dp"
+    android:layout_marginBottom="15dp"
+    android:layout_gravity="end" >
+  
+
+    <ir.adad.AdView
+        android:id="@+id/ad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        token="16fef1f4b3e44dd8927c33050d96bf6d"
+        android:layout_marginTop="10dp" />
+    
+    <TextView
+        android:id="@+id/txtTozih"
+        android:background="@android:color/transparent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_below="@+id/ad"
+        android:gravity="end"
+        android:padding="8dp"
+        android:lineSpacingExtra="6dp"
+        android:text="dostan"
+        android:textSize="20sp" />
+    
+
+    
+    
+
+</RelativeLayout>
+</ScrollView>
